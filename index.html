@@ -1361,7 +1361,7 @@
                     🤫 VER / KOPYA İSTE [V]
                 </button>
                 <button type="button" id="btnWhisperSus" class="btn-ctx-snitch hidden">
-                    🤫 "SUS / SHH" FISILDA (MİKROFON TEST)
+                    🤫 "SUS / ŞŞŞ" FISILDA (MİKROFON TEST)
                 </button>
             </div>
             <div id="paperTimerTrack" class="paper-timer-track hidden">
@@ -1597,14 +1597,17 @@
                 ctxPaperOpen: (num, opt, txt, rem) =>
                     `👀 Soru ${num} Cevabı: <span class="revealed-answer-pill">${opt}) ${txt}</span> (${rem} sn)`,
                 ctxSnitchWarn: '🤓 Arka sıradaki gözlüklü öğrenci el kaldırdı! Mikrofona kısık sesle <strong>"SUS"</strong> veya <strong>"ŞŞŞ"</strong> de!',
+                ctxWindowLook: (rem) => `👀 Pencere kontrol ediliyor... (${rem} sn sonra tahtaya dönülecek)`,
                 examQuestionTitle: (num, total) => `SORU ${num} / ${total}`,
                 examPromptDefault: 'Doğru şıkkı seçerek kağıdını doldur',
                 examPromptCorrect: (opt) => `✅ Doğru cevap (${opt}) kağıdına yazıldı!`,
                 examPromptWrong: (opt) => `❌ Yanlış şık (${opt})! Silgi lekesi oldu, tekrar dene!`,
                 navLeft: '◀ SOL CAM',
+                navLeftTimer: (rem) => `◀ SOL CAM (${rem}s)`,
                 navFront: '▲ TAHTA (ÖN)',
                 navRight: 'KOPYA ÇEK ▶',
                 navBack: '▼ ARKA CAM',
+                navBackTimer: (rem) => `▼ ARKA CAM (${rem}s)`,
                 navUnderDesk: '📄 SIRA ALTI [S]',
                 navPhoneSeat: (rem, max) => `📱 TELEFON (${rem}/${max})`,
                 navPhoneReturn: '🏃 SIRAMA DÖN',
@@ -1665,7 +1668,7 @@
                         <div class="guide-card-title sky">🎯 1. AMAÇ, KAMERA & SINAV KAĞIDI KONTROLLERİ</div>
                         <ul class="guide-list">
                             <li><strong>Ana Hedef:</strong> Üstteki geri sayım bitip okul zili çalmadan önce tüm çoktan seçmeli (<strong>A, B, C, D</strong>) sınav sorularını doğru şıkkı işaretleyerek tamamla.</li>
-                            <li><strong>4 Kamera Açısı:</strong> Alt paneldeki butonlarla, ekrana parmağınla sağa/sola kaydırarak veya <span class="guide-kbd">Q / E</span> (<span class="guide-kbd">◀ / ▶</span>) tuşlarıyla <strong>Tahta (Ön)</strong>, <strong>Kopya Çek (Sağ)</strong>, <strong>Sol Cam</strong> ve <strong>Arka Cam</strong> arasında geçiş yap.</li>
+                            <li><strong>4 Kamera Açısı:</strong> Alt paneldeki butonlarla, ekrana parmağınla sağa/sola kaydırarak veya <span class="guide-kbd">Q / E</span> (<span class="guide-kbd">◀ / ▶</span>) tuşlarıyla <strong>Tahta (Ön)</strong>, <strong>Kopya Çek (Sağ)</strong>, <strong>Sol Cam</strong> ve <strong>Arka Cam</strong> arasında geçiş yap. Camlara baktığında <strong>5 saniye</strong> sonra otomatik olarak tahtaya dönersin.</li>
                             <li><strong>Şık İşaretleme:</strong> Kağıttaki şıklara dokunarak veya klavyeden <span class="guide-kbd">1-4</span> (<span class="guide-kbd">A-D</span>) tuşlarıyla cevabı yaz.</li>
                         </ul>
                     </div>
@@ -1764,14 +1767,17 @@
                 ctxPaperOpen: (num, opt, txt, rem) =>
                     `👀 Q${num} Answer: <span class="revealed-answer-pill">${opt}) ${txt}</span> (${rem}s)`,
                 ctxSnitchWarn: '🤓 Back-row bespectacled student raised his hand! Whisper <strong>"SHH"</strong> or <strong>"SUS"</strong> into your mic!',
+                ctxWindowLook: (rem) => `👀 Checking window... (Returning to board in ${rem}s)`,
                 examQuestionTitle: (num, total) => `QUESTION ${num} / ${total}`,
                 examPromptDefault: 'Select the correct option to fill your sheet',
                 examPromptCorrect: (opt) => `✅ Correct answer (${opt}) written on your sheet!`,
                 examPromptWrong: (opt) => `❌ Wrong option (${opt})! Eraser smudge—try again!`,
                 navLeft: '◀ LEFT WIN',
+                navLeftTimer: (rem) => `◀ LEFT WIN (${rem}s)`,
                 navFront: '▲ BOARD (FRONT)',
                 navRight: 'CHEAT RIGHT ▶',
                 navBack: '▼ REAR WIN',
+                navBackTimer: (rem) => `▼ REAR WIN (${rem}s)`,
                 navUnderDesk: '📄 UNDER DESK [S]',
                 navPhoneSeat: (rem, max) => `📱 PHONE (${rem}/${max})`,
                 navPhoneReturn: '🏃 RETURN SEAT',
@@ -1832,7 +1838,7 @@
                         <div class="guide-card-title sky">🎯 1. OBJECTIVE, CAMERA & EXAM SHEET CONTROLS</div>
                         <ul class="guide-list">
                             <li><strong>Goal:</strong> Complete all multiple-choice (<strong>A, B, C, D</strong>) exam questions before the countdown hits zero and the school bell rings.</li>
-                            <li><strong>4 Camera Angles:</strong> Use bottom buttons, swipe left/right, or press <span class="guide-kbd">Q / E</span> (<span class="guide-kbd">◀ / ▶</span>) to switch between <strong>Board (Front)</strong>, <strong>Cheat (Right)</strong>, <strong>Left Window</strong>, and <strong>Rear Window</strong>.</li>
+                            <li><strong>4 Camera Angles:</strong> Use bottom buttons, swipe left/right, or press <span class="guide-kbd">Q / E</span> (<span class="guide-kbd">◀ / ▶</span>) to switch between <strong>Board (Front)</strong>, <strong>Cheat (Right)</strong>, <strong>Left Window</strong>, and <strong>Rear Window</strong>. Looking at either window automatically returns to the board after <strong>5 seconds</strong>.</li>
                             <li><strong>Answering:</strong> Tap choices on the sheet or press <span class="guide-kbd">1-4</span> (<span class="guide-kbd">A-D</span>) keys.</li>
                         </ul>
                     </div>
@@ -4347,12 +4353,14 @@
         };
 
         const VIEW_ORDER = ['LEFT', 'FRONT', 'RIGHT', 'BACK'];
+        const WINDOW_LOOK_DURATION = 5.0;
 
         let gameState = {
             status: 'START',
             baseDifficulty: 1,
             useMic: false,
             currentView: 'FRONT',
+            windowLookTimer: 0,
             targetYaw: 0,
             currentYaw: 0,
             targetPitch: -0.05,
@@ -4487,11 +4495,10 @@
             setText('btnWhisperVer', t.btnWhisperVer);
             setText('btnWhisperSus', t.btnWhisperSus);
 
-            setText('btnViewLeft', t.navLeft);
             setText('btnViewFront', t.navFront);
             setText('btnViewRight', t.navRight);
-            setText('btnViewBack', t.navBack);
             setText('btnUnderDesk', t.navUnderDesk);
+            updateViewButtons();
 
             setText('statAnsweredLabel', t.statAnsweredLabel);
             setText('statSnipersLabel', t.statSnipersLabel);
@@ -4611,6 +4618,7 @@
 
             gameState.underDesk.active = true;
             gameState.currentView = 'FRONT';
+            gameState.windowLookTimer = 0;
             gameState.targetYaw = 0;
             gameState.targetPitch = -0.82;
             gameState.targetFov = 48;
@@ -4710,971 +4718,473 @@
                 startWalkBackToSeat();
                 return;
             }
-            if (gameState.phone.mode !== 'AT_SEAT' || gameState.phone.looksRemaining <= 0) return;
+            if (gameState.phone.mode !== 'AT_SEAT') return;
+            if (gameState.phone.looksRemaining <= 0) return;
 
             gameState.phone.looksRemaining -= 1;
             gameState.phone.mode = 'WALKING_TO_PHONE';
             gameState.phone.walkProgress = 0;
-
             gameState.currentView = 'FRONT';
-            gameState.targetYaw = 0.08;
-            gameState.targetPitch = -0.68;
+            gameState.windowLookTimer = 0;
+            gameState.targetYaw = -0.18;
+            gameState.targetPitch = -0.52;
             gameState.targetFov = 46;
-
             updateViewButtons();
             updateContextPanelUI();
             updatePhoneButtonUI();
         }
 
         function startWalkBackToSeat() {
-            if (gameState.status !== 'PLAYING') return;
             if (gameState.phone.mode !== 'AT_PHONE' && gameState.phone.mode !== 'WALKING_TO_PHONE') return;
-
+            const phoneOverlay = document.getElementById('teacherPhoneOverlay');
+            if (phoneOverlay) phoneOverlay.classList.add('hidden');
             gameState.phone.mode = 'WALKING_BACK';
-            gameState.phone.walkProgress = 0;
-            const overlay = document.getElementById('teacherPhoneOverlay');
-            if (overlay) overlay.classList.add('hidden');
-
-            gameState.currentView = 'FRONT';
             gameState.targetYaw = 0;
             gameState.targetPitch = -0.05;
             gameState.targetFov = 62;
-
-            updateViewButtons();
             updatePhoneButtonUI();
         }
 
-        function renderCurrentExamQuestion() {
-            const qIdx = gameState.currentQuestionIndex;
-            const total = gameState.questions.length;
-            const pct = Math.round((qIdx / total) * 100);
-            const t = I18N[currentLang];
+        function triggerSecretSniperPanic() {
+            if (gameState.status !== 'PLAYING') return;
+            if (gameState.phone.mode !== 'AT_SEAT') return;
+            if (gameState.currentView !== 'RIGHT') return;
+            if (gameState.classmate.panicCooldown > 0) return;
 
-            const pBar = document.getElementById('progressBar');
-            const pPct = document.getElementById('progressPercent');
-            if (pBar) pBar.style.width = `${pct}%`;
-            if (pPct) pPct.textContent = `${qIdx} / ${total} (%${pct})`;
+            gameState.classmate.panicCooldown = 1.6;
+            gameState.noiseGraceTimer = 1.6;
 
-            if (qIdx >= total) return;
-
-            const currentQ = gameState.questions[qIdx];
-            const titleEl = document.getElementById('examQuestionTitle');
-            const textEl = document.getElementById('examQuestionText');
-            const fbEl = document.getElementById('examFeedbackLabel');
-
-            if (titleEl) titleEl.textContent = t.examQuestionTitle(qIdx + 1, total);
-            if (textEl) textEl.textContent = `${qIdx + 1}) ${currentQ.q[currentLang]}`;
-            if (fbEl) {
-                fbEl.textContent = t.examPromptDefault;
-                fbEl.style.color = '#475569';
+            if (!gameState.sniper.active) {
+                audioEngine.playClassmatePanicShout();
+                triggerGameOver('FALSE_PANIC');
+                return;
             }
 
-            const buttons = document.querySelectorAll('#abcdGrid .abcd-btn');
-            buttons.forEach(btn => {
-                const opt = btn.getAttribute('data-opt');
-                btn.className = 'abcd-btn';
-                btn.innerHTML = `<span class="abcd-letter">${opt}</span> <span>${currentQ.options[currentLang][opt]}</span>`;
+            audioEngine.playClassmatePanicShout();
+            gameState.classmate.panicTimer = 7.5;
+            gameState.classmate.paperSharedTimer = 7.5;
+            gameState.classmate.paperMaxDuration = 7.5;
+
+            gameState.teacher.state = 'DISTRACTED';
+            gameState.teacher.timer = 7.5;
+
+            const toast = document.getElementById('secretPanicToast');
+            if (toast) toast.classList.remove('hidden');
+            gameState.secretPanicToastTimer = 5.0;
+
+            updateTeacherStatusHUD();
+            updateContextPanelUI();
+        }
+
+        function requestPaperFromClassmate() {
+            if (gameState.status !== 'PLAYING') return;
+            if (gameState.phone.mode !== 'AT_SEAT') return;
+            if (gameState.currentView !== 'RIGHT') return;
+            if (gameState.classmate.whisperCooldown > 0) return;
+
+            const cfg = DIFFICULTY_CONFIGS[gameState.baseDifficulty];
+            const duration = cfg.paperDuration;
+
+            gameState.classmate.whisperCooldown = 0.65;
+            gameState.classmate.paperSharedTimer = duration;
+            gameState.classmate.paperMaxDuration = duration;
+            gameState.classmate.nodTimer = 0.55;
+            gameState.noiseGraceTimer = 0.7;
+
+            audioEngine.triggerWhisperCommand();
+            audioEngine.playPaperAndPencil(true);
+
+            updateContextPanelUI();
+        }
+
+        function updateContextPanelUI() {
+            const panel = document.getElementById('contextPanel');
+            const msgEl = document.getElementById('contextSpeechText');
+            const verBtn = document.getElementById('btnWhisperVer');
+            const susBtn = document.getElementById('btnWhisperSus');
+            const timerTrack = document.getElementById('paperTimerTrack');
+            const timerFill = document.getElementById('paperTimerFill');
+            if (!panel || !msgEl) return;
+
+            const t = I18N[currentLang];
+
+            if (gameState.phone.mode !== 'AT_SEAT' || gameState.underDesk.active) {
+                panel.classList.add('hidden');
+                return;
+            }
+
+            // Sol veya Arka camdayken 5 saniye geri sayım bilgisi göster
+            if (gameState.currentView === 'LEFT' || gameState.currentView === 'BACK') {
+                // Eğer arka camdaysak ve ispiyoncu aktifse önceliği ispiyoncu paneline ver
+                if (gameState.currentView === 'BACK' && gameState.snitch.active) {
+                    panel.classList.remove('hidden', 'paper-open');
+                    panel.classList.add('panic-open');
+                    if (verBtn) verBtn.classList.add('hidden');
+                    if (susBtn) susBtn.classList.toggle('hidden', audioEngine.micActive);
+                    if (timerTrack) timerTrack.classList.remove('hidden');
+                    if (timerFill) {
+                        const pct = Math.max(0, Math.min(100, (gameState.snitch.timer / gameState.snitch.maxTime) * 100));
+                        timerFill.style.width = pct + '%';
+                    }
+                    msgEl.innerHTML = t.ctxSnitchWarn;
+                    return;
+                }
+
+                panel.classList.remove('hidden', 'paper-open', 'panic-open');
+                if (verBtn) verBtn.classList.add('hidden');
+                if (susBtn) susBtn.classList.add('hidden');
+                if (timerTrack) timerTrack.classList.remove('hidden');
+                if (timerFill) {
+                    const pct = Math.max(0, Math.min(100, (gameState.windowLookTimer / WINDOW_LOOK_DURATION) * 100));
+                    timerFill.style.width = pct + '%';
+                }
+                const remSec = Math.max(0.1, gameState.windowLookTimer).toFixed(1);
+                msgEl.textContent = t.ctxWindowLook(remSec);
+                return;
+            }
+
+            if (gameState.snitch.active) {
+                panel.classList.remove('hidden', 'paper-open');
+                panel.classList.add('panic-open');
+                if (verBtn) verBtn.classList.add('hidden');
+                if (susBtn) susBtn.classList.toggle('hidden', audioEngine.micActive);
+                if (timerTrack) timerTrack.classList.remove('hidden');
+                if (timerFill) {
+                    const pct = Math.max(0, Math.min(100, (gameState.snitch.timer / gameState.snitch.maxTime) * 100));
+                    timerFill.style.width = pct + '%';
+                }
+                msgEl.innerHTML = t.ctxSnitchWarn;
+                return;
+            }
+
+            if (gameState.currentView !== 'RIGHT') {
+                panel.classList.add('hidden');
+                return;
+            }
+
+            panel.classList.remove('hidden');
+            if (susBtn) susBtn.classList.add('hidden');
+            const qIdx = gameState.currentQuestionIndex;
+            const currentQ = gameState.questions[qIdx];
+
+            if (gameState.classmate.paperSharedTimer > 0 && currentQ) {
+                const ansOpt = currentQ.answer;
+                const ansText = currentQ.options[currentLang][ansOpt];
+                const remSec = gameState.classmate.paperSharedTimer.toFixed(1);
+
+                panel.classList.remove('panic-open');
+                panel.classList.add('paper-open');
+                if (verBtn) verBtn.classList.add('hidden');
+                if (timerTrack) timerTrack.classList.remove('hidden');
+
+                if (timerFill) {
+                    const pct = Math.max(0, Math.min(100, (gameState.classmate.paperSharedTimer / gameState.classmate.paperMaxDuration) * 100));
+                    timerFill.style.width = pct + '%';
+                }
+
+                if (gameState.classmate.panicTimer > 0) {
+                    panel.classList.remove('paper-open');
+                    panel.classList.add('panic-open');
+                    msgEl.innerHTML = t.ctxPanicOpen(qIdx + 1, ansOpt, ansText, remSec);
+                } else {
+                    msgEl.innerHTML = t.ctxPaperOpen(qIdx + 1, ansOpt, ansText, remSec);
+                }
+            } else {
+                panel.classList.remove('paper-open', 'panic-open');
+                if (verBtn) verBtn.classList.remove('hidden');
+                if (timerTrack) timerTrack.classList.add('hidden');
+                msgEl.innerHTML = t.ctxAskCopy;
+            }
+        }
+
+        function renderCurrentExamQuestion() {
+            const total = gameState.totalQuestions;
+            const idx = Math.min(gameState.currentQuestionIndex, total - 1);
+            const qObj = gameState.questions[idx];
+            if (!qObj) return;
+            const t = I18N[currentLang];
+
+            document.getElementById('examQuestionTitle').textContent = t.examQuestionTitle(idx + 1, total);
+            document.getElementById('examQuestionText').textContent = `${idx + 1}) ${qObj.q[currentLang]}`;
+            document.getElementById('examFeedbackLabel').textContent = t.examPromptDefault;
+            document.getElementById('examFeedbackLabel').style.color = '#475569';
+
+            const grid = document.getElementById('abcdGrid');
+            const buttons = grid.querySelectorAll('.abcd-btn');
+            ['A', 'B', 'C', 'D'].forEach((letter, i) => {
+                const btn = buttons[i];
+                if (!btn) return;
+                btn.classList.remove('btn-wrong', 'btn-correct');
+                btn.disabled = false;
+                btn.innerHTML = `<span class="abcd-letter">${letter}</span> <span>${qObj.options[currentLang][letter]}</span>`;
             });
 
             if (gameState.phone.mode === 'AT_PHONE') {
                 renderTeacherPhoneContent();
             }
+
             if (gameState.underDesk.active) {
                 const bodyEl = document.getElementById('underDeskBody');
                 if (bodyEl) {
                     bodyEl.innerHTML = t.underDeskFormulaLine(
-                        qIdx + 1,
-                        currentQ.formula[currentLang],
-                        currentQ.answer,
-                        currentQ.options[currentLang][currentQ.answer]
+                        idx + 1,
+                        qObj.formula[currentLang],
+                        qObj.answer,
+                        qObj.options[currentLang][qObj.answer]
                     );
                 }
             }
+
+            updateContextPanelUI();
         }
 
-        function handlePlayerAnswerChoice(chosenLetter) {
+        function handleOptionSelect(selectedOpt, btnEl) {
             if (gameState.status !== 'PLAYING') return;
-            const qIdx = gameState.currentQuestionIndex;
-            if (qIdx >= gameState.questions.length) return;
+            const idx = gameState.currentQuestionIndex;
+            if (idx >= gameState.totalQuestions) return;
+
+            const qObj = gameState.questions[idx];
+            if (!qObj) return;
             const t = I18N[currentLang];
 
-            const currentQ = gameState.questions[qIdx];
-            const card = document.getElementById('examSheetCard');
-            const feedback = document.getElementById('examFeedbackLabel');
-            const clickedBtn = document.querySelector(`#abcdGrid .abcd-btn[data-opt="${chosenLetter}"]`);
+            const sheetCard = document.getElementById('examSheetCard');
+            const feedbackEl = document.getElementById('examFeedbackLabel');
 
-            if (chosenLetter === currentQ.answer) {
+            if (selectedOpt === qObj.answer) {
                 audioEngine.playAnswerSelectSound(true);
-                if (clickedBtn) clickedBtn.classList.add('btn-correct');
-                if (card) card.classList.add('correct-flash');
-                if (feedback) {
-                    feedback.textContent = t.examPromptCorrect(chosenLetter);
-                    feedback.style.color = '#059669';
-                }
+                audioEngine.playPaperAndPencil(true);
 
-                if (gameState.classmate.panicTimer <= 0) {
-                    gameState.classmate.paperSharedTimer = 0;
-                }
-                updateContextPanelUI();
+                if (btnEl) btnEl.classList.add('btn-correct');
+                sheetCard.classList.remove('wrong-shake');
+                sheetCard.classList.add('correct-flash');
+                feedbackEl.textContent = t.examPromptCorrect(selectedOpt);
+                feedbackEl.style.color = '#059669';
 
                 gameState.currentQuestionIndex += 1;
+                updateProgressUI();
 
-                setTimeout(() => {
-                    if (card) card.classList.remove('correct-flash');
-                    if (gameState.currentQuestionIndex >= gameState.questions.length) {
-                        triggerVictory();
-                    } else {
-                        renderCurrentExamQuestion();
-                        updateContextPanelUI();
-                    }
-                }, 240);
+                if (gameState.currentQuestionIndex >= gameState.totalQuestions) {
+                    setTimeout(() => {
+                        if (gameState.status === 'PLAYING') {
+                            triggerGameOver('WIN');
+                        }
+                    }, 220);
+                } else {
+                    setTimeout(() => {
+                        if (gameState.status === 'PLAYING') {
+                            sheetCard.classList.remove('correct-flash');
+                            renderCurrentExamQuestion();
+                        }
+                    }, 260);
+                }
             } else {
                 audioEngine.playAnswerSelectSound(false);
-                if (clickedBtn) clickedBtn.classList.add('btn-wrong');
-                if (card) {
-                    card.classList.remove('wrong-shake');
-                    void card.offsetWidth;
-                    card.classList.add('wrong-shake');
-                }
-                if (feedback) {
-                    feedback.textContent = t.examPromptWrong(chosenLetter);
-                    feedback.style.color = '#dc2626';
-                }
+                if (btnEl) btnEl.classList.add('btn-wrong');
+                sheetCard.classList.remove('wrong-shake');
+                void sheetCard.offsetWidth;
+                sheetCard.classList.add('wrong-shake');
+                feedbackEl.textContent = t.examPromptWrong(selectedOpt);
+                feedbackEl.style.color = '#dc2626';
             }
         }
 
-        function grantClassmatePaper() {
+        function setView(viewName) {
             if (gameState.status !== 'PLAYING') return;
-            if (gameState.phone.mode !== 'AT_SEAT') return;
-            if (gameState.classmate.whisperCooldown > 0) return;
-
-            const cfg = DIFFICULTY_CONFIGS[gameState.baseDifficulty];
-            gameState.classmate.paperMaxDuration = cfg.paperDuration;
-            gameState.classmate.paperSharedTimer = cfg.paperDuration;
-            gameState.classmate.nodTimer = 0.65;
-            gameState.classmate.whisperCooldown = 0.7;
-
-            if (!gameState.snitch.active && gameState.snitch.cooldown <= 0 && Math.random() < 0.45) {
-                gameState.snitch.active = true;
-                gameState.snitch.timer = 0;
-                const toast = document.getElementById('snitchToast');
-                if (toast) toast.classList.remove('hidden');
-                audioEngine.playSnitchAlert();
+            if (gameState.underDesk.active) {
+                closeUnderDeskPeek();
             }
-
-            audioEngine.playPaperAndPencil(true);
-            updateContextPanelUI();
-        }
-
-        function triggerSecretSniperPanic() {
-            if (gameState.status !== 'PLAYING') return;
-            if (gameState.classmate.panicCooldown > 0) return;
-
-            // Keskin nişancı gerçekten aktif değilse sahte alarm cezası!
-            if (!gameState.sniper.active || gameState.sniper.retreating) {
-                triggerGameOver('FALSE_PANIC');
-                return;
-            }
-
-            const DISTRACT_TIME = 7.5;
-            gameState.classmate.panicCooldown = 16.0;
-            gameState.classmate.panicTimer = DISTRACT_TIME;
-            gameState.classmate.paperMaxDuration = DISTRACT_TIME;
-            gameState.classmate.paperSharedTimer = DISTRACT_TIME;
-            gameState.noiseGraceTimer = 1.5;
-
-            gameState.teacher.state = 'DISTRACTED';
-            gameState.teacher.timer = DISTRACT_TIME;
-            alertExclamation.visible = true;
-            updateTeacherStatusHUD();
-
-            gameState.secretPanicToastTimer = 3.8;
-            const panicToast = document.getElementById('secretPanicToast');
-            if (panicToast) panicToast.classList.remove('hidden');
-
-            audioEngine.playClassmatePanicShout();
-            updateContextPanelUI();
-        }
-
-        audioEngine.onKeywordSpoken = () => {
-            if (gameState.status === 'PLAYING' && gameState.currentView === 'RIGHT' && gameState.phone.mode === 'AT_SEAT') {
-                grantClassmatePaper();
-            }
-        };
-
-        audioEngine.onSniperShoutSpoken = () => {
-            if (gameState.status === 'PLAYING' && gameState.currentView === 'RIGHT' && gameState.phone.mode === 'AT_SEAT') {
-                triggerSecretSniperPanic();
-            }
-        };
-
-        audioEngine.onSusSpoken = () => {
-            if (gameState.status === 'PLAYING' && gameState.currentView === 'BACK' && gameState.phone.mode === 'AT_SEAT' && gameState.snitch.active) {
-                silenceBackSnitch();
-            }
-        };
-
-        function updateContextPanelUI() {
-            const panel = document.getElementById('contextPanel');
-            const textEl = document.getElementById('contextSpeechText');
-            const timerTrack = document.getElementById('paperTimerTrack');
-            const timerFill = document.getElementById('paperTimerFill');
-            const btnWhisper = document.getElementById('btnWhisperVer');
-            const btnWhisperSus = document.getElementById('btnWhisperSus');
-
-            if (!panel || !textEl) return;
-
-            if (gameState.status !== 'PLAYING' || gameState.phone.mode !== 'AT_SEAT' || gameState.underDesk.active) {
-                panel.classList.add('hidden');
-                return;
-            }
-
-            const t = I18N[currentLang];
-            const v = gameState.currentView;
-            if (btnWhisper) btnWhisper.classList.add('hidden');
-            if (btnWhisperSus) btnWhisperSus.classList.add('hidden');
-            if (timerTrack) timerTrack.classList.add('hidden');
-            panel.classList.remove('paper-open', 'panic-open');
-
-            if (v === 'RIGHT') {
-                panel.classList.remove('hidden');
-                if (btnWhisper) btnWhisper.classList.remove('hidden');
-                const qIdx = gameState.currentQuestionIndex;
-                const currentQ = gameState.questions[qIdx];
-
-                if (gameState.classmate.panicTimer > 0 && currentQ) {
-                    const rem = gameState.classmate.panicTimer.toFixed(1);
-                    const pct = Math.max(0, Math.min(100, (gameState.classmate.panicTimer / 7.5) * 100));
-                    panel.classList.add('panic-open');
-                    if (timerTrack) timerTrack.classList.remove('hidden');
-                    if (timerFill) timerFill.style.width = `${pct}%`;
-                    textEl.innerHTML = t.ctxPanicOpen(qIdx + 1, currentQ.answer, currentQ.options[currentLang][currentQ.answer], rem);
-                } else if (gameState.classmate.paperSharedTimer > 0 && currentQ) {
-                    const rem = gameState.classmate.paperSharedTimer.toFixed(1);
-                    const pct = Math.max(0, Math.min(100, (gameState.classmate.paperSharedTimer / gameState.classmate.paperMaxDuration) * 100));
-                    panel.classList.add('paper-open');
-                    if (timerTrack) timerTrack.classList.remove('hidden');
-                    if (timerFill) timerFill.style.width = `${pct}%`;
-                    textEl.innerHTML = t.ctxPaperOpen(qIdx + 1, currentQ.answer, currentQ.options[currentLang][currentQ.answer], rem);
-                } else {
-                    textEl.innerHTML = t.ctxAskCopy;
-                }
-            } else if (v === 'BACK' && gameState.snitch.active) {
-                panel.classList.remove('hidden');
-                if (btnWhisperSus && !audioEngine.micActive) {
-                    btnWhisperSus.classList.remove('hidden');
-                }
-                panel.classList.add('panic-open');
-                textEl.innerHTML = t.ctxSnitchWarn;
-            } else {
-                panel.classList.add('hidden');
-            }
-        }
-
-        function setCameraView(view) {
-            if (gameState.status !== 'PLAYING') return;
-            if (gameState.underDesk.active) closeUnderDeskPeek();
             if (gameState.phone.mode !== 'AT_SEAT') {
                 startWalkBackToSeat();
             }
-            gameState.currentView = view;
-            gameState.targetYaw = VIEW_ANGLES[view];
-            gameState.targetPitch = -0.05;
-            gameState.targetFov = (view === 'RIGHT') ? 50 : 62;
+            gameState.currentView = viewName;
+            gameState.targetYaw = VIEW_ANGLES[viewName];
+
+            // Sol veya Arka cama bakılıyorsa 5 saniyelik otomatik dönüş sayacını başlat
+            if (viewName === 'LEFT' || viewName === 'BACK') {
+                gameState.windowLookTimer = WINDOW_LOOK_DURATION;
+            } else {
+                gameState.windowLookTimer = 0;
+            }
+
+            if (viewName === 'RIGHT') {
+                gameState.targetPitch = -0.18;
+                gameState.targetFov = 58;
+            } else {
+                gameState.targetPitch = -0.05;
+                gameState.targetFov = 62;
+            }
+
             updateViewButtons();
             updateContextPanelUI();
         }
 
-        function rotateCameraStep(dir) {
+        function stepCameraView(delta) {
             if (gameState.status !== 'PLAYING') return;
+            if (gameState.phone.mode !== 'AT_SEAT') return;
             const idx = VIEW_ORDER.indexOf(gameState.currentView);
-            const nextIdx = (idx + dir + VIEW_ORDER.length) % VIEW_ORDER.length;
-            setCameraView(VIEW_ORDER[nextIdx]);
+            const nextIdx = (idx + delta + VIEW_ORDER.length) % VIEW_ORDER.length;
+            setView(VIEW_ORDER[nextIdx]);
         }
 
         function updateViewButtons() {
-            const v = gameState.currentView;
-            const atSeat = (gameState.phone.mode === 'AT_SEAT' && !gameState.underDesk.active);
-            const bLeft = document.getElementById('btnViewLeft');
-            const bFront = document.getElementById('btnViewFront');
-            const bRight = document.getElementById('btnViewRight');
-            const bBack = document.getElementById('btnViewBack');
+            const t = I18N[currentLang];
+            const map = {
+                LEFT: document.getElementById('btnViewLeft'),
+                FRONT: document.getElementById('btnViewFront'),
+                RIGHT: document.getElementById('btnViewRight'),
+                BACK: document.getElementById('btnViewBack')
+            };
 
-            if (bLeft) bLeft.className = (atSeat && v === 'LEFT') ? 'nav-btn active-view' : 'nav-btn';
-            if (bFront) bFront.className = (atSeat && v === 'FRONT') ? 'nav-btn active-view' : 'nav-btn';
-            if (bRight) bRight.className = (atSeat && v === 'RIGHT') ? 'nav-btn active-copy' : 'nav-btn';
-            if (bBack) bBack.className = (atSeat && v === 'BACK') ? 'nav-btn active-view' : 'nav-btn';
+            Object.entries(map).forEach(([key, btn]) => {
+                if (!btn) return;
+                btn.classList.remove('active-view', 'active-copy');
+                if (gameState.phone.mode === 'AT_SEAT' && !gameState.underDesk.active && key === gameState.currentView) {
+                    btn.classList.add(key === 'RIGHT' ? 'active-copy' : 'active-view');
+                }
+            });
+
+            if (map.LEFT) {
+                if (gameState.currentView === 'LEFT' && gameState.windowLookTimer > 0) {
+                    map.LEFT.textContent = t.navLeftTimer(Math.ceil(gameState.windowLookTimer));
+                } else {
+                    map.LEFT.textContent = t.navLeft;
+                }
+            }
+            if (map.BACK) {
+                if (gameState.currentView === 'BACK' && gameState.windowLookTimer > 0) {
+                    map.BACK.textContent = t.navBackTimer(Math.ceil(gameState.windowLookTimer));
+                } else {
+                    map.BACK.textContent = t.navBack;
+                }
+            }
+        }
+
+        function triggerGlintFlash() {
+            const overlay = document.getElementById('glintFlashOverlay');
+            if (!overlay) return;
+            overlay.style.opacity = '0.9';
+            setTimeout(() => {
+                overlay.style.opacity = '0';
+            }, 190);
+        }
+
+        function showSniperAt(location) {
+            sniperGroup.visible = true;
+            sniperGroup.rotation.set(0, 0, 0);
+            sniperGroup.scale.set(1, 1, 1);
+
+            if (location === 'LEFT') {
+                gameState.sniper.baseRoofY = leftRoofY;
+                sniperGroup.position.set(-11.2, leftRoofY + 0.25, 1.25);
+                sniperGroup.rotation.y = Math.PI / 2;
+            } else {
+                gameState.sniper.baseRoofY = backRoofY;
+                sniperGroup.position.set(-1.35, backRoofY + 0.25, 11.2);
+                sniperGroup.rotation.y = Math.PI;
+            }
         }
 
         function spawnSniper() {
-            const cfg = DIFFICULTY_CONFIGS[gameState.baseDifficulty];
             const loc = Math.random() < 0.5 ? 'LEFT' : 'BACK';
+            const cfg = DIFFICULTY_CONFIGS[gameState.baseDifficulty];
+            const scaledAim = Math.max(cfg.minAimTime, cfg.aimTime - gameState.snipersScared * 0.14);
+
             gameState.sniper.active = true;
             gameState.sniper.location = loc;
-            gameState.sniper.timer = 0;
+            gameState.sniper.timer = scaledAim;
+            gameState.sniper.maxTime = scaledAim;
             gameState.sniper.retreating = false;
+            gameState.sniper.retreatTimer = 0;
 
-            const progressRatio = gameState.currentQuestionIndex / gameState.totalQuestions;
-            const rawAim = cfg.aimTime - progressRatio * (cfg.aimTime - cfg.minAimTime);
-            gameState.sniper.maxTime = Math.max(cfg.minAimTime, rawAim);
-
-            if (loc === 'LEFT') {
-                gameState.sniper.baseRoofY = leftRoofY;
-                sniperGroup.position.set(-12.2, leftRoofY, 1.0);
-                sniperGroup.lookAt(SEAT_CAMERA_POS);
-            } else {
-                gameState.sniper.baseRoofY = backRoofY;
-                sniperGroup.position.set(-1.0, backRoofY, 12.2);
-                sniperGroup.lookAt(SEAT_CAMERA_POS);
-            }
-
-            scopeGlint.scale.set(1, 1, 1);
-            scopeHalo.scale.set(1, 1, 1);
-            scopeHalo.material.opacity = 0.15;
-            glintPointLight.intensity = 1.5;
-
-            sniperGroup.visible = true;
-            sniperLaserLine.visible = true;
+            showSniperAt(loc);
             audioEngine.playSpatialSniperCock(loc, gameState.currentYaw);
         }
 
-        function triggerSniperSpottedVisuals() {
-            const glintOverlay = document.getElementById('glintFlashOverlay');
-            if (glintOverlay) {
-                glintOverlay.style.opacity = '1';
-                setTimeout(() => {
-                    glintOverlay.style.opacity = '0';
-                }, 240);
-            }
+        function scareSniperAway() {
+            if (!gameState.sniper.active || gameState.sniper.retreating) return;
+            gameState.sniper.retreating = true;
+            gameState.sniper.retreatTimer = 0.55;
+            gameState.snipersScared += 1;
+            deskLaserDot.visible = false;
+            sniperLaserLine.visible = false;
 
-            gameState.glintToastTimer = 1.5;
-            const gToast = document.getElementById('glintToast');
-            if (gToast) gToast.classList.remove('hidden');
-
-            scopeGlint.scale.set(3.4, 3.4, 3.4);
-            scopeHalo.scale.set(4.2, 4.2, 4.2);
-            scopeHalo.material.opacity = 0.95;
-            glintPointLight.intensity = 14;
-
+            triggerGlintFlash();
             audioEngine.playSniperSpottedGlint();
-        }
 
-        function alertTeacherFromNoise() {
-            if (gameState.teacher.state !== 'WRITING') return;
-            gameState.teacher.state = 'ALERTED';
-            gameState.teacher.timer = 0.55;
-            alertExclamation.visible = true;
-            audioEngine.playTeacherAlert();
-            updateTeacherStatusHUD();
-        }
-
-        function triggerGameOver(reasonType) {
-            if (gameState.status !== 'PLAYING') return;
-            gameState.status = 'GAMEOVER';
-
-            const t = I18N[currentLang];
-            const phoneOv = document.getElementById('teacherPhoneOverlay');
-            const deskOv = document.getElementById('underDeskOverlay');
-            if (phoneOv) phoneOv.classList.add('hidden');
-            if (deskOv) deskOv.classList.add('hidden');
-            deskLaserDot.visible = false;
-
-            const overlay = document.getElementById('damageOverlay');
-            const crackSvg = document.getElementById('crackedGlassSvg');
-            if (overlay) overlay.style.opacity = '1';
-            document.body.classList.add('shake-active');
-
-            const endBadge = document.getElementById('endBadge');
-            const endTitle = document.getElementById('endTitle');
-            const endReason = document.getElementById('endReason');
-            if (endBadge) {
-                endBadge.style.background = 'rgba(239, 68, 68, 0.18)';
-                endBadge.style.borderColor = 'rgba(239, 68, 68, 0.5)';
-                endBadge.style.color = '#f87171';
-            }
-
-            let stateKey = reasonType;
-            if (reasonType === 'SNIPER') {
-                stateKey = (gameState.sniper.location === 'LEFT') ? 'SNIPER_LEFT' : 'SNIPER_BACK';
-                if (crackSvg) {
-                    crackSvg.style.display = 'block';
-                    crackSvg.style.opacity = '1';
-                }
-                audioEngine.playGunshot(true);
-            } else if (reasonType === 'TIME_UP') {
-                audioEngine.playSchoolBell();
-            } else {
-                gameState.teacher.state = 'SHOOTING';
-                teacherGroup.rotation.y = (reasonType === 'TEACHER_PHONE') ? 0.55 : 0;
-                teacherGun.visible = true;
-                teacherRightArm.rotation.x = -Math.PI / 2.1;
-                teacherMuzzleLight.intensity = 6;
-                audioEngine.playGunshot(false);
-            }
-
-            const info = t.endStates[stateKey] || t.endStates.TEACHER;
-            if (endBadge) endBadge.textContent = info.badge;
-            if (endTitle) endTitle.textContent = info.title;
-            if (endReason) endReason.textContent = info.reason;
-
-            setTimeout(() => {
-                const hudTop = document.getElementById('hudTop');
-                const hudBottom = document.getElementById('hudBottom');
-                const endScreen = document.getElementById('endScreen');
-                if (hudTop) {
-                    hudTop.classList.add('hidden');
-                    hudTop.style.display = 'none';
-                }
-                if (hudBottom) {
-                    hudBottom.classList.add('hidden');
-                    hudBottom.style.display = 'none';
-                }
-                const fProg = document.getElementById('finalProgress');
-                const fSnip = document.getElementById('finalSnipers');
-                if (fProg) fProg.textContent = `${gameState.currentQuestionIndex} / ${gameState.totalQuestions}`;
-                if (fSnip) fSnip.textContent = `${gameState.snipersScared}`;
-                if (endScreen) {
-                    endScreen.classList.remove('hidden');
-                    endScreen.style.display = 'flex';
-                }
-            }, 680);
-        }
-
-        function triggerVictory() {
-            if (gameState.status !== 'PLAYING') return;
-            gameState.status = 'WIN';
-            audioEngine.playVictory();
-            deskLaserDot.visible = false;
-
-            const t = I18N[currentLang];
-            const hudTop = document.getElementById('hudTop');
-            const hudBottom = document.getElementById('hudBottom');
-            const endScreen = document.getElementById('endScreen');
-            const phoneOv = document.getElementById('teacherPhoneOverlay');
-            const deskOv = document.getElementById('underDeskOverlay');
-
-            if (hudTop) {
-                hudTop.classList.add('hidden');
-                hudTop.style.display = 'none';
-            }
-            if (hudBottom) {
-                hudBottom.classList.add('hidden');
-                hudBottom.style.display = 'none';
-            }
-            if (phoneOv) phoneOv.classList.add('hidden');
-            if (deskOv) deskOv.classList.add('hidden');
-
-            const badge = document.getElementById('endBadge');
-            if (badge) {
-                badge.textContent = t.endStates.WIN.badge;
-                badge.style.background = 'rgba(16, 185, 129, 0.2)';
-                badge.style.borderColor = '#10b981';
-                badge.style.color = '#34d399';
-            }
-
-            const endTitle = document.getElementById('endTitle');
-            const endReason = document.getElementById('endReason');
-            const fProg = document.getElementById('finalProgress');
-            const fSnip = document.getElementById('finalSnipers');
-
-            if (endTitle) endTitle.textContent = t.endStates.WIN.title;
-            if (endReason) {
-                endReason.textContent = t.endStates.WIN.reason(t.diffNames[gameState.baseDifficulty], gameState.totalQuestions);
-            }
-            if (fProg) fProg.textContent = `${gameState.totalQuestions} / ${gameState.totalQuestions}`;
-            if (fSnip) fSnip.textContent = `${gameState.snipersScared}`;
-            if (endScreen) {
-                endScreen.classList.remove('hidden');
-                endScreen.style.display = 'flex';
-            }
-        }
-
-        // =========================================================================
-        // 6. ANA OYUN DÖNGÜSÜ (UPDATE & RENDER)
-        // =========================================================================
-        let lastTime = performance.now();
-
-        function updateGame(dt) {
-            minuteHand.rotation.z -= dt * 0.4;
-            hourHand.rotation.z -= dt * 0.033;
-
-            const micLevel = audioEngine.updateMicLevel();
-            const startBar = document.getElementById('startMicBar');
-            const hudBar = document.getElementById('hudMicBar');
-            if (startBar) startBar.style.width = `${micLevel}%`;
-            if (hudBar) hudBar.style.width = `${micLevel}%`;
-
-            if (gameState.status !== 'PLAYING') return;
-
-            const cfg = DIFFICULTY_CONFIGS[gameState.baseDifficulty];
-
-            gameState.examTimeRemaining -= dt;
-            const clockEl = document.getElementById('examClockText');
-            const timerCard = document.getElementById('hudTimerCard');
-            if (clockEl) clockEl.textContent = formatClock(gameState.examTimeRemaining);
-            if (timerCard) {
-                if (gameState.examTimeRemaining <= 15) {
-                    timerCard.classList.add('urgent');
-                    gameState.heartbeatAccum += dt;
-                    if (gameState.heartbeatAccum >= 0.85) {
-                        gameState.heartbeatAccum = 0;
-                        audioEngine.playHeartbeatTick();
-                    }
-                } else {
-                    timerCard.classList.remove('urgent');
-                }
-            }
-            if (gameState.examTimeRemaining <= 0) {
-                triggerGameOver('TIME_UP');
-                return;
-            }
-
-            if (gameState.noiseGraceTimer > 0) gameState.noiseGraceTimer -= dt;
-            if (gameState.classmate.whisperCooldown > 0) gameState.classmate.whisperCooldown -= dt;
-            if (gameState.classmate.panicCooldown > 0) gameState.classmate.panicCooldown -= dt;
-            if (gameState.snitch.cooldown > 0) gameState.snitch.cooldown -= dt;
-
-            if (gameState.glintToastTimer > 0) {
-                gameState.glintToastTimer -= dt;
-                if (gameState.glintToastTimer <= 0) {
-                    const gToast = document.getElementById('glintToast');
-                    if (gToast) gToast.classList.add('hidden');
-                }
-            }
-
-            if (gameState.secretPanicToastTimer > 0) {
-                gameState.secretPanicToastTimer -= dt;
-                if (gameState.secretPanicToastTimer <= 0) {
-                    const pToast = document.getElementById('secretPanicToast');
-                    if (pToast) pToast.classList.add('hidden');
-                }
-            }
-
-            // Arka Sıradaki İspiyoncu Öğrenci (Sadece sesle susturulur)
-            if (gameState.snitch.active) {
-                gameState.snitch.timer += dt;
-                snRaiseArm.rotation.x = Math.sin(performance.now() * 0.015) * 0.15;
-
-                if (
-                    audioEngine.micActive &&
-                    gameState.phone.mode === 'AT_SEAT' &&
-                    !gameState.underDesk.active &&
-                    gameState.currentView === 'BACK' &&
-                    micLevel >= 12 &&
-                    micLevel <= audioEngine.threshold + 6
-                ) {
-                    silenceBackSnitch();
-                } else if (gameState.snitch.timer >= gameState.snitch.maxTime) {
-                    triggerGameOver('SNITCH');
-                    return;
-                }
-            } else {
-                snRaiseArm.rotation.x += (Math.PI - snRaiseArm.rotation.x) * Math.min(1, dt * 10);
-            }
-
-            // Kamera Yürüme / Sıra Altı / Bakış Açısı Güncellemesi
-            let walkBobY = 0;
-            let walkRollZ = 0;
-
-            if (gameState.phone.mode === 'WALKING_TO_PHONE') {
-                gameState.phone.walkProgress += dt * 1.55;
-                const t = Math.min(1, gameState.phone.walkProgress);
-                const ease = t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
-
-                gameState.cameraPos.lerpVectors(SEAT_CAMERA_POS, PHONE_CAMERA_POS, ease);
-                walkBobY = Math.abs(Math.sin(t * Math.PI * 5)) * 0.045;
-                walkRollZ = Math.sin(t * Math.PI * 5) * 0.018;
-                audioEngine.playSneakFootstep();
-
-                if (t >= 1) {
-                    gameState.phone.mode = 'AT_PHONE';
-                    updatePhoneButtonUI();
-                    renderTeacherPhoneContent();
-                    const phoneOv = document.getElementById('teacherPhoneOverlay');
-                    if (phoneOv) phoneOv.classList.remove('hidden');
-                    audioEngine.playPhoneUnlockChime();
-                }
-            } else if (gameState.phone.mode === 'WALKING_BACK') {
-                gameState.phone.walkProgress += dt * 1.75;
-                const t = Math.min(1, gameState.phone.walkProgress);
-                const ease = t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
-
-                gameState.cameraPos.lerpVectors(PHONE_CAMERA_POS, SEAT_CAMERA_POS, ease);
-                walkBobY = Math.abs(Math.sin(t * Math.PI * 5)) * 0.045;
-                walkRollZ = Math.sin(t * Math.PI * 5) * 0.018;
-                audioEngine.playSneakFootstep();
-
-                if (t >= 1) {
-                    gameState.phone.mode = 'AT_SEAT';
-                    updatePhoneButtonUI();
-                    updateViewButtons();
-                    updateContextPanelUI();
-                }
-            } else if (gameState.phone.mode === 'AT_PHONE') {
-                gameState.cameraPos.copy(PHONE_CAMERA_POS);
-            } else if (gameState.underDesk.active) {
-                gameState.cameraPos.lerp(UNDER_DESK_CAMERA_POS, Math.min(1, dt * 12));
-            } else {
-                gameState.cameraPos.lerp(SEAT_CAMERA_POS, Math.min(1, dt * 12));
-            }
-
-            camera.position.set(
-                gameState.cameraPos.x,
-                gameState.cameraPos.y + walkBobY,
-                gameState.cameraPos.z
-            );
-
-            let diffAngle = gameState.targetYaw - gameState.currentYaw;
-            while (diffAngle > Math.PI) diffAngle -= Math.PI * 2;
-            while (diffAngle < -Math.PI) diffAngle += Math.PI * 2;
-            gameState.currentYaw += diffAngle * Math.min(1, dt * 12);
-
-            gameState.currentPitch += (gameState.targetPitch - gameState.currentPitch) * Math.min(1, dt * 10);
-
-            camera.rotation.order = 'YXZ';
-            camera.rotation.y = gameState.currentYaw;
-            camera.rotation.x = gameState.currentPitch + Math.sin(performance.now() * 0.0025) * 0.006;
-            camera.rotation.z = walkRollZ;
-
-            camera.fov += (gameState.targetFov - camera.fov) * Math.min(1, dt * 9);
-            camera.updateProjectionMatrix();
-
-            // Yandaki ve Öndeki Öğrenci Animasyonları
-            const noiseExceeded = (gameState.noiseGraceTimer <= 0) && (micLevel > audioEngine.threshold);
-
-            if (
-                gameState.phone.mode === 'AT_SEAT' &&
-                !gameState.underDesk.active &&
-                gameState.currentView === 'RIGHT' &&
-                gameState.classmate.paperSharedTimer <= 0 &&
-                gameState.classmate.panicTimer <= 0 &&
-                !noiseExceeded &&
-                micLevel >= 14 &&
-                micLevel <= audioEngine.threshold
-            ) {
-                grantClassmatePaper();
-            }
-
-            if (gameState.classmate.panicTimer > 0) {
-                gameState.classmate.panicTimer -= dt;
-                gameState.classmate.paperSharedTimer = gameState.classmate.panicTimer;
-
-                fsLeftArm.position.set(-0.26, 1.34, -0.05);
-                fsLeftArm.rotation.x = Math.PI;
-                fsRightArm.position.set(0.26, 1.34, -0.05);
-                fsRightArm.rotation.x = Math.PI;
-
-                classmateGroup.rotation.y = -0.55 + Math.sin(performance.now() * 0.03) * 0.14;
-                cmHead.rotation.x = Math.sin(performance.now() * 0.04) * 0.25;
-                cmLeftArm.position.set(-0.28, 1.38, -0.05);
-                cmLeftArm.rotation.x = Math.PI;
-                cmRightArm.position.set(0.28, 1.38, -0.05);
-                cmRightArm.rotation.x = Math.PI;
-
-                classmateDeskObj.paper.position.x += (-0.36 - classmateDeskObj.paper.position.x) * Math.min(1, dt * 12);
-                classmateDeskObj.paper.rotation.z += (0.20 - classmateDeskObj.paper.rotation.z) * Math.min(1, dt * 12);
-                if (classmateDeskObj.coverBook) {
-                    classmateDeskObj.coverBook.position.x += (0.45 - classmateDeskObj.coverBook.position.x) * Math.min(1, dt * 12);
-                }
-
-                if (gameState.currentView === 'RIGHT') updateContextPanelUI();
-
-                if (gameState.classmate.panicTimer <= 0) {
-                    gameState.classmate.panicTimer = 0;
-                    gameState.classmate.paperSharedTimer = 0;
-                    updateContextPanelUI();
-                }
-            } else {
-                fsLeftArm.position.set(-0.24, 0.96, -0.18);
-                fsLeftArm.rotation.x = Math.PI / 3;
-                fsRightArm.position.set(0.24, 0.96, -0.18);
-                fsRightArm.rotation.x = Math.PI / 3;
-
-                cmLeftArm.position.set(-0.24, 0.96, -0.18);
-                cmLeftArm.rotation.x = Math.PI / 3;
-                cmRightArm.position.set(0.24, 0.96, -0.18);
-                cmRightArm.rotation.x = Math.PI / 3;
-
-                if (gameState.classmate.paperSharedTimer > 0) {
-                    gameState.classmate.paperSharedTimer -= dt;
-                    classmateDeskObj.paper.position.x += (-0.34 - classmateDeskObj.paper.position.x) * Math.min(1, dt * 11);
-                    classmateDeskObj.paper.rotation.z += (0.18 - classmateDeskObj.paper.rotation.z) * Math.min(1, dt * 11);
-                    if (classmateDeskObj.coverBook) {
-                        classmateDeskObj.coverBook.position.x += (0.42 - classmateDeskObj.coverBook.position.x) * Math.min(1, dt * 11);
-                    }
-
-                    if (gameState.currentView === 'RIGHT') updateContextPanelUI();
-
-                    if (gameState.classmate.paperSharedTimer <= 0) {
-                        gameState.classmate.paperSharedTimer = 0;
-                        audioEngine.playPaperAndPencil(true);
-                        updateContextPanelUI();
-                    }
-                } else {
-                    classmateDeskObj.paper.position.x += (0.18 - classmateDeskObj.paper.position.x) * Math.min(1, dt * 11);
-                    classmateDeskObj.paper.rotation.z += (-0.15 - classmateDeskObj.paper.rotation.z) * Math.min(1, dt * 11);
-                    if (classmateDeskObj.coverBook) {
-                        classmateDeskObj.coverBook.position.x += (0.16 - classmateDeskObj.coverBook.position.x) * Math.min(1, dt * 11);
-                    }
-                }
-
-                if (gameState.classmate.nodTimer > 0) {
-                    gameState.classmate.nodTimer -= dt;
-                    classmateGroup.rotation.y = -0.35;
-                    cmHead.rotation.x = Math.sin(gameState.classmate.nodTimer * 18) * 0.22;
-                } else {
-                    classmateGroup.rotation.y += (0 - classmateGroup.rotation.y) * Math.min(1, dt * 8);
-                    cmHead.rotation.x = 0;
-                }
-            }
-
-            // Öğretmen Yapay Zekası (Sadece ses bariyeri aşılınca arkasına döner)
-            if (gameState.teacher.state === 'WRITING') {
-                gameState.teacher.chalkPhase += dt * 9;
-                teacherGroup.position.x += (0.15 - teacherGroup.position.x) * Math.min(1, dt * 6);
-                teacherGroup.position.z += (-3.55 - teacherGroup.position.z) * Math.min(1, dt * 6);
-                teacherGroup.rotation.y = Math.PI;
-                teacherRightArm.rotation.x = -1.9 + Math.sin(gameState.teacher.chalkPhase) * 0.22;
-                teacherRightArm.rotation.z = -0.25 + Math.cos(gameState.teacher.chalkPhase * 0.7) * 0.15;
-
-                updateChalkboardStrokes(dt);
-                audioEngine.playChalkStroke();
-
-                if (noiseExceeded) {
-                    if (gameState.phone.mode !== 'AT_SEAT') {
-                        triggerGameOver('TEACHER_PHONE');
-                        return;
-                    }
-                    alertTeacherFromNoise();
-                }
-            } else if (gameState.teacher.state === 'DISTRACTED') {
-                gameState.teacher.timer -= dt;
-                teacherGroup.position.x += (-2.8 - teacherGroup.position.x) * Math.min(1, dt * 4);
-                teacherGroup.position.z += (-1.2 - teacherGroup.position.z) * Math.min(1, dt * 4);
-                teacherGroup.rotation.y = Math.PI / 2 + Math.sin(performance.now() * 0.008) * 0.28;
-                teacherRightArm.rotation.x = -0.5;
-                if (gameState.teacher.timer <= 0) {
-                    gameState.teacher.state = 'WRITING';
-                    alertExclamation.visible = false;
-                    updateTeacherStatusHUD();
-                }
-            } else if (gameState.teacher.state === 'ALERTED') {
-                gameState.teacher.timer -= dt;
-                teacherGroup.rotation.y += (0 - teacherGroup.rotation.y) * Math.min(1, dt * 10);
-                if (gameState.teacher.timer <= 0) {
-                    gameState.teacher.state = 'LOOKING';
-                    gameState.teacher.timer = cfg.teacherLookTime;
-                    alertExclamation.visible = false;
-                    updateTeacherStatusHUD();
-                }
-            } else if (gameState.teacher.state === 'LOOKING') {
-                teacherGroup.rotation.y = 0;
-                teacherRightArm.rotation.x = 0;
-                teacherRightArm.rotation.z = 0;
-                gameState.teacher.timer -= dt;
-
-                if (gameState.phone.mode !== 'AT_SEAT') {
-                    triggerGameOver('TEACHER_PHONE');
-                    return;
-                }
-
-                if (gameState.currentView === 'RIGHT' || gameState.currentView === 'BACK' || noiseExceeded) {
-                    triggerGameOver('TEACHER');
-                    return;
-                }
-
-                if (gameState.teacher.timer <= 0) {
-                    gameState.teacher.state = 'WRITING';
-                    updateTeacherStatusHUD();
-                }
-            }
-
-            // Keskin Nişancı Yapay Zekası & Kırmızı Lazer Nişangâhı
-            if (!gameState.sniper.active) {
-                deskLaserDot.visible = false;
-                gameState.sniper.cooldown -= dt;
-                if (gameState.sniper.cooldown <= 0) {
-                    spawnSniper();
-                }
-            } else if (gameState.sniper.retreating) {
-                deskLaserDot.visible = false;
-                gameState.sniper.retreatTimer -= dt;
-                sniperGroup.position.y -= dt * 1.65;
-                scopeHalo.material.opacity = Math.max(0, scopeHalo.material.opacity - dt * 1.4);
-                glintPointLight.intensity = Math.max(0, glintPointLight.intensity - dt * 18);
-
-                if (gameState.sniper.retreatTimer <= 0) {
-                    gameState.sniper.active = false;
-                    gameState.sniper.retreating = false;
-                    sniperGroup.visible = false;
-                    sniperLaserLine.visible = false;
-                    const progressRatio = gameState.currentQuestionIndex / gameState.totalQuestions;
-                    const span = cfg.sniperCooldownMax - cfg.sniperCooldownMin;
-                    const baseCd = cfg.sniperCooldownMax - progressRatio * (span * 0.5);
-                    gameState.sniper.cooldown = Math.max(cfg.sniperCooldownMin, baseCd - Math.random() * (span * 0.4));
-                }
-            } else {
-                gameState.sniper.timer += dt;
-
-                const pulse = 0.85 + Math.sin(performance.now() * 0.024) * 0.35;
-                scopeGlint.scale.set(pulse, pulse, pulse);
-
-                const glintWorld = new THREE.Vector3();
-                scopeGlint.getWorldPosition(glintWorld);
-                const targetPoint = gameState.cameraPos.clone().add(new THREE.Vector3(0, -0.15, 0));
-                sniperLaserLine.geometry.setFromPoints([glintWorld, targetPoint]);
-                sniperLaserLine.visible = true;
-
-                const timeLeft = gameState.sniper.maxTime - gameState.sniper.timer;
-                if (timeLeft <= 1.2) {
-                    deskLaserDot.visible = true;
-                    deskLaserDot.position.x = -1.35 + Math.sin(performance.now() * 0.045) * 0.14;
-                    deskLaserDot.position.z = 0.85 + Math.cos(performance.now() * 0.038) * 0.12;
-                    deskLaserGlow.intensity = 1.6;
-                } else {
-                    deskLaserDot.visible = false;
-                }
-
-                if (gameState.phone.mode === 'AT_SEAT' && !gameState.underDesk.active && gameState.currentView === gameState.sniper.location) {
-                    gameState.sniper.retreating = true;
-                    gameState.sniper.retreatTimer = 0.75;
-                    gameState.snipersScared += 1;
-                    sniperLaserLine.visible = false;
-                    deskLaserDot.visible = false;
-                    triggerSniperSpottedVisuals();
-                } else if (gameState.sniper.timer >= gameState.sniper.maxTime) {
-                    deskLaserDot.visible = false;
-                    triggerGameOver('SNIPER');
-                    return;
-                }
-            }
-        }
-
-        function animate(now) {
-            const dt = Math.min(0.05, (now - lastTime) / 1000);
-            lastTime = now;
-            updateGame(dt);
-            renderer.render(scene, camera);
-            requestAnimationFrame(animate);
-        }
-
-        // =========================================================================
-        // 7. KULLANICI ETKİLEŞİMLERİ & İDEMPOTENT OLAY BAĞLAMA
-        // =========================================================================
-        function bindTap(el, handler) {
-            if (!el || el.dataset.bound === '1') return;
-            el.dataset.bound = '1';
-            el.addEventListener('click', (e) => {
-                e.preventDefault();
-                handler(e);
-            });
-        }
-
-        function syncThreshold(val) {
-            const num = parseInt(val, 10);
-            audioEngine.threshold = num;
-            const sSlider = document.getElementById('startMicSlider');
-            const hSlider = document.getElementById('hudMicSlider');
-            const sMarker = document.getElementById('startMicMarker');
-            const hMarker = document.getElementById('hudMicMarker');
-            if (sSlider) sSlider.value = num;
-            if (hSlider) hSlider.value = num;
-            if (sMarker) sMarker.style.left = `${num}%`;
-            if (hMarker) hMarker.style.left = `${num}%`;
+            const toast = document.getElementById('glintToast');
+            if (toast) toast.classList.remove('hidden');
+            gameState.glintToastTimer = 2.0;
         }
 
         function selectDifficulty(level) {
             gameState.baseDifficulty = level;
             const cfg = DIFFICULTY_CONFIGS[level];
-            if (!cfg) return;
-            const styles = {
-                1: 'diff-btn active-easy',
-                2: 'diff-btn active-med',
-                3: 'diff-btn active-hard',
-                4: 'diff-btn active-extreme',
-                5: 'diff-btn active-ultra'
-            };
+            const t = I18N[currentLang];
+
             [1, 2, 3, 4, 5].forEach(lvl => {
                 const btn = document.getElementById(`diffBtn-${lvl}`);
-                if (btn) btn.className = (lvl === level) ? styles[lvl] : 'diff-btn';
+                if (!btn) return;
+                btn.className = 'diff-btn';
+                if (lvl === level) {
+                    if (lvl === 1) btn.classList.add('active-easy');
+                    if (lvl === 2) btn.classList.add('active-med');
+                    if (lvl === 3) btn.classList.add('active-hard');
+                    if (lvl === 4) btn.classList.add('active-extreme');
+                    if (lvl === 5) btn.classList.add('active-ultra');
+                }
             });
-            syncThreshold(cfg.defaultThreshold);
 
-            const subEl = document.getElementById('startSubtitle');
-            const copyDescEl = document.getElementById('ruleCopyDesc');
-            if (currentLang === 'en') {
-                if (subEl) {
-                    subEl.innerHTML =
-                        `Fill all <strong>${cfg.totalQuestions} questions (A, B, C, D)</strong> before the bell rings! Ask your classmate <strong>"give" / "ver"</strong> (${cfg.paperDuration.toFixed(1)}s), peek at your <strong>under-desk note</strong>, silence the <strong>rear snitch</strong>, or sneak to the <strong>teacher's phone (${cfg.maxPhoneLooks}/${cfg.maxPhoneLooks})</strong>!`;
-                }
-                if (copyDescEl) {
-                    copyDescEl.innerHTML =
-                        `Look right and say <strong>"give"</strong> / <strong>"ver"</strong> (${cfg.paperDuration.toFixed(1)}s), peek <strong>Under Desk (S)</strong>, or sneak to <strong>Phone (${cfg.maxPhoneLooks}/${cfg.maxPhoneLooks})</strong>!`;
-                }
-            } else {
-                if (subEl) {
-                    subEl.innerHTML =
-                        `Zil çalmadan <strong>${cfg.totalQuestions} soruyu A, B, C, D</strong> şıklarından seçerek doldur! Arkadaşından <strong>"ver" / "give"</strong> iste (${cfg.paperDuration.toFixed(1)} sn), <strong>sıra altı notuna</strong> bak, arka sıradaki <strong>ispiyoncuyu sustur</strong> veya <strong>hocanın telefonuna (${cfg.maxPhoneLooks}/${cfg.maxPhoneLooks})</strong> süzül!`;
-                }
-                if (copyDescEl) {
-                    copyDescEl.innerHTML =
-                        `Sağa bakıp <strong>"ver"</strong> / <strong>"give"</strong> de (${cfg.paperDuration.toFixed(1)} sn), <strong>Sıra Altı (S)</strong> notuna eğil ya da <strong>Telefon (${cfg.maxPhoneLooks}/${cfg.maxPhoneLooks})</strong> ile masaya süzül!`;
-                }
-            }
+            audioEngine.threshold = cfg.defaultThreshold;
+            const startSlider = document.getElementById('startMicSlider');
+            const hudSlider = document.getElementById('hudMicSlider');
+            const startMarker = document.getElementById('startMicMarker');
+            const hudMarker = document.getElementById('hudMicMarker');
+            const hudDiff = document.getElementById('hudDiffText');
+
+            if (startSlider) startSlider.value = cfg.defaultThreshold;
+            if (hudSlider) hudSlider.value = cfg.defaultThreshold;
+            if (startMarker) startMarker.style.left = cfg.defaultThreshold + '%';
+            if (hudMarker) hudMarker.style.left = cfg.defaultThreshold + '%';
+            if (hudDiff) hudDiff.textContent = t.diffNames[level];
         }
 
-        function switchStartMenuTab(tabName) {
-            const setupView = document.getElementById('menuSetupView');
-            const guideView = document.getElementById('menuGuideView');
-            const tabSetupBtn = document.getElementById('tabSetupBtn');
-            const tabGuideBtn = document.getElementById('tabGuideBtn');
-            if (!setupView || !guideView || !tabSetupBtn || !tabGuideBtn) return;
-
-            if (tabName === 'GUIDE') {
-                setupView.classList.add('hidden');
-                guideView.classList.remove('hidden');
-                tabSetupBtn.classList.remove('active');
-                tabGuideBtn.classList.add('active');
-            } else {
-                guideView.classList.add('hidden');
-                setupView.classList.remove('hidden');
-                tabGuideBtn.classList.remove('active');
-                tabSetupBtn.classList.add('active');
-            }
+        function updateProgressUI() {
+            const total = gameState.totalQuestions;
+            const done = Math.min(gameState.currentQuestionIndex, total);
+            const pct = Math.min(100, Math.round((done / total) * 100));
+            const bar = document.getElementById('progressBar');
+            const txt = document.getElementById('progressPercent');
+            if (bar) bar.style.width = pct + '%';
+            if (txt) txt.textContent = `${done} / ${total} (%${pct})`;
         }
 
-        let testToggle = false;
-        function runSpatialSoundTest() {
-            testToggle = !testToggle;
-            const loc = testToggle ? 'LEFT' : 'BACK';
-            audioEngine.playSpatialSniperCock(loc, 0);
-            const t = I18N[currentLang];
-            const fbEl = document.getElementById('startFeedback');
-            if (fbEl) {
-                fbEl.textContent = testToggle ? t.testLeftMsg : t.testBackMsg;
-            }
-        }
-
-        async function startGame(useMic) {
+        function startGame(withMic) {
             audioEngine.init();
-            gameState.useMic = useMic;
-
-            const t = I18N[currentLang];
-            const cfg = DIFFICULTY_CONFIGS[gameState.baseDifficulty];
-            resetChalkboardStrokes();
-
+            gameState.useMic = withMic;
             gameState.status = 'PLAYING';
-            gameState.totalQuestions = cfg.totalQuestions;
-            gameState.maxPhoneLooks = cfg.maxPhoneLooks;
-            gameState.examTimeRemaining = cfg.examSeconds;
-            gameState.heartbeatAccum = 0;
             gameState.currentView = 'FRONT';
+            gameState.windowLookTimer = 0;
             gameState.targetYaw = 0;
             gameState.currentYaw = 0;
             gameState.targetPitch = -0.05;
             gameState.currentPitch = -0.05;
             gameState.targetFov = 62;
             gameState.cameraPos.copy(SEAT_CAMERA_POS);
+            camera.position.copy(SEAT_CAMERA_POS);
+            camera.fov = 62;
+            camera.updateProjectionMatrix();
+
+            const cfg = DIFFICULTY_CONFIGS[gameState.baseDifficulty];
+            gameState.totalQuestions = cfg.totalQuestions;
+            gameState.maxPhoneLooks = cfg.maxPhoneLooks;
+            gameState.questions = buildShuffledExam(cfg.totalQuestions);
+            gameState.currentQuestionIndex = 0;
+            gameState.examTimeRemaining = cfg.examSeconds;
+            gameState.heartbeatAccum = 0;
+            gameState.snipersScared = 0;
+            gameState.noiseGraceTimer = 1.0;
+            gameState.glintToastTimer = 0;
+            gameState.secretPanicToastTimer = 0;
 
             gameState.phone = {
                 looksRemaining: cfg.maxPhoneLooks,
@@ -5691,15 +5201,8 @@
                 active: false,
                 timer: 0,
                 maxTime: 5.5,
-                cooldown: 12.0
+                cooldown: 11.0
             };
-
-            gameState.questions = buildShuffledExam(cfg.totalQuestions);
-            gameState.currentQuestionIndex = 0;
-            gameState.snipersScared = 0;
-            gameState.noiseGraceTimer = 1.0;
-            gameState.glintToastTimer = 0;
-            gameState.secretPanicToastTimer = 0;
 
             gameState.classmate = {
                 paperSharedTimer: 0,
@@ -5710,18 +5213,13 @@
                 panicCooldown: 0
             };
 
-            gameState.teacher = {
-                state: 'WRITING',
-                timer: 0,
-                chalkPhase: 0
-            };
-
+            gameState.teacher = { state: 'WRITING', timer: 0, chalkPhase: 0 };
             gameState.sniper = {
                 active: false,
                 location: 'LEFT',
                 timer: 0,
                 maxTime: cfg.aimTime,
-                cooldown: Math.max(2.6, cfg.sniperCooldownMin - 0.8),
+                cooldown: 3.4,
                 retreating: false,
                 retreatTimer: 0,
                 baseRoofY: leftRoofY
@@ -5733,322 +5231,334 @@
             alertExclamation.visible = false;
             teacherMuzzleLight.intensity = 0;
             sniperGroup.visible = false;
-            sniperLaserLine.visible = false;
             deskLaserDot.visible = false;
+            sniperLaserLine.visible = false;
+            resetChalkboardStrokes();
 
-            const idsToHide = ['teacherPhoneOverlay', 'underDeskOverlay', 'glintToast', 'secretPanicToast', 'snitchToast'];
-            idsToHide.forEach(id => {
-                const el = document.getElementById(id);
-                if (el) el.classList.add('hidden');
-            });
+            const phoneOverlay = document.getElementById('teacherPhoneOverlay');
+            if (phoneOverlay) phoneOverlay.classList.add('hidden');
+            const underDeskOverlay = document.getElementById('underDeskOverlay');
+            if (underDeskOverlay) underDeskOverlay.classList.add('hidden');
+            const snitchToast = document.getElementById('snitchToast');
+            if (snitchToast) snitchToast.classList.add('hidden');
 
-            const glintOv = document.getElementById('glintFlashOverlay');
-            const dmgOv = document.getElementById('damageOverlay');
-            const crackSvg = document.getElementById('crackedGlassSvg');
-            if (glintOv) glintOv.style.opacity = '0';
-            if (dmgOv) dmgOv.style.opacity = '0';
-            if (crackSvg) {
-                crackSvg.style.opacity = '0';
-                crackSvg.style.display = 'none';
+            const dmg = document.getElementById('damageOverlay');
+            const svg = document.getElementById('crackedGlassSvg');
+            if (dmg) dmg.style.opacity = '0';
+            if (svg) {
+                svg.style.display = 'none';
+                svg.style.opacity = '0';
             }
-            document.body.classList.remove('shake-active');
 
-            const hudDiff = document.getElementById('hudDiffText');
-            if (hudDiff) hudDiff.textContent = t.diffNames[gameState.baseDifficulty];
-            updateTeacherStatusHUD();
-
-            const startScreenEl = document.getElementById('startScreen');
-            const endScreenEl = document.getElementById('endScreen');
+            const startEl = document.getElementById('startScreen');
+            const endEl = document.getElementById('endScreen');
             const hudTopEl = document.getElementById('hudTop');
-            const hudBottomEl = document.getElementById('hudBottom');
+            const hudBotEl = document.getElementById('hudBottom');
 
-            if (startScreenEl) {
-                startScreenEl.classList.add('hidden');
-                startScreenEl.style.display = 'none';
-            }
-            if (endScreenEl) {
-                endScreenEl.classList.add('hidden');
-                endScreenEl.style.display = 'none';
-            }
-            if (hudTopEl) {
-                hudTopEl.classList.remove('hidden');
-                hudTopEl.style.display = 'flex';
-            }
-            if (hudBottomEl) {
-                hudBottomEl.classList.remove('hidden');
-                hudBottomEl.style.display = 'flex';
+            if (startEl) { startEl.classList.add('hidden'); startEl.style.display = 'none'; }
+            if (endEl) { endEl.classList.add('hidden'); endEl.style.display = 'none'; }
+            if (hudTopEl) { hudTopEl.classList.remove('hidden'); hudTopEl.style.display = 'flex'; }
+            if (hudBotEl) { hudBotEl.classList.remove('hidden'); hudBotEl.style.display = 'flex'; }
+
+            const clockEl = document.getElementById('examClockText');
+            const timerCard = document.getElementById('hudTimerCard');
+            if (clockEl) clockEl.textContent = formatClock(gameState.examTimeRemaining);
+            if (timerCard) timerCard.classList.remove('urgent');
+
+            const t = I18N[currentLang];
+            const micLabel = document.getElementById('hudMicLabel');
+            if (micLabel) {
+                micLabel.textContent = audioEngine.micActive ? t.hudMicActive : t.hudMicMuted;
             }
 
+            updateTeacherStatusHUD();
+            updateProgressUI();
             renderCurrentExamQuestion();
             updateViewButtons();
-            updateContextPanelUI();
             updatePhoneButtonUI();
-            window.focus();
-
-            if (useMic) {
-                if (!audioEngine.micActive) {
-                    await audioEngine.enableMicrophone();
-                }
-            } else {
-                audioEngine.micActive = false;
-            }
-
-            const simBtn = document.getElementById('btnSimulateNoise');
-            const micLabel = document.getElementById('hudMicLabel');
-            if (audioEngine.micActive) {
-                if (simBtn) simBtn.classList.add('hidden');
-                if (micLabel) micLabel.textContent = t.hudMicActive;
-            } else {
-                if (simBtn) simBtn.classList.remove('hidden');
-                if (micLabel) micLabel.textContent = t.hudMicMuted;
-            }
+            updateContextPanelUI();
         }
 
         function returnToMainMenu() {
             gameState.status = 'START';
-            gameState.phone.mode = 'AT_SEAT';
-            gameState.phone.walkProgress = 0;
-            gameState.underDesk.active = false;
-            gameState.snitch.active = false;
-            gameState.currentView = 'FRONT';
-            gameState.targetYaw = 0;
-            gameState.currentYaw = 0;
-            gameState.targetPitch = -0.05;
-            gameState.currentPitch = -0.05;
-            gameState.targetFov = 62;
-            gameState.cameraPos.copy(SEAT_CAMERA_POS);
-            camera.position.copy(SEAT_CAMERA_POS);
-
             gameState.sniper.active = false;
-            gameState.sniper.retreating = false;
+            gameState.snitch.active = false;
+            gameState.windowLookTimer = 0;
             sniperGroup.visible = false;
-            sniperLaserLine.visible = false;
             deskLaserDot.visible = false;
-
-            gameState.teacher.state = 'WRITING';
-            gameState.teacher.timer = 0;
-            teacherGroup.position.set(0.15, 0, -3.55);
-            teacherGroup.rotation.y = Math.PI;
-            teacherGun.visible = false;
-            alertExclamation.visible = false;
+            sniperLaserLine.visible = false;
             teacherMuzzleLight.intensity = 0;
 
-            gameState.classmate.paperSharedTimer = 0;
-            gameState.classmate.panicTimer = 0;
+            const phoneOverlay = document.getElementById('teacherPhoneOverlay');
+            if (phoneOverlay) phoneOverlay.classList.add('hidden');
+            const underDeskOverlay = document.getElementById('underDeskOverlay');
+            if (underDeskOverlay) underDeskOverlay.classList.add('hidden');
 
-            const idsToHide = ['glintToast', 'secretPanicToast', 'snitchToast', 'teacherPhoneOverlay', 'underDeskOverlay'];
-            idsToHide.forEach(id => {
-                const el = document.getElementById(id);
-                if (el) el.classList.add('hidden');
-            });
-
-            const glintOv = document.getElementById('glintFlashOverlay');
-            const dmgOv = document.getElementById('damageOverlay');
-            const crackSvg = document.getElementById('crackedGlassSvg');
-            if (glintOv) glintOv.style.opacity = '0';
-            if (dmgOv) dmgOv.style.opacity = '0';
-            if (crackSvg) {
-                crackSvg.style.opacity = '0';
-                crackSvg.style.display = 'none';
+            const dmg = document.getElementById('damageOverlay');
+            const svg = document.getElementById('crackedGlassSvg');
+            if (dmg) dmg.style.opacity = '0';
+            if (svg) {
+                svg.style.display = 'none';
+                svg.style.opacity = '0';
             }
-            document.body.classList.remove('shake-active');
 
-            const startScreenEl = document.getElementById('startScreen');
-            const endScreenEl = document.getElementById('endScreen');
             const hudTopEl = document.getElementById('hudTop');
-            const hudBottomEl = document.getElementById('hudBottom');
+            const hudBotEl = document.getElementById('hudBottom');
+            const endEl = document.getElementById('endScreen');
+            const startEl = document.getElementById('startScreen');
 
-            if (endScreenEl) {
-                endScreenEl.classList.add('hidden');
-                endScreenEl.style.display = 'none';
-            }
-            if (hudTopEl) {
-                hudTopEl.classList.add('hidden');
-                hudTopEl.style.display = 'none';
-            }
-            if (hudBottomEl) {
-                hudBottomEl.classList.add('hidden');
-                hudBottomEl.style.display = 'none';
-            }
-            if (startScreenEl) {
-                startScreenEl.classList.remove('hidden');
-                startScreenEl.style.display = 'flex';
-            }
+            if (hudTopEl) { hudTopEl.classList.add('hidden'); hudTopEl.style.display = 'none'; }
+            if (hudBotEl) { hudBotEl.classList.add('hidden'); hudBotEl.style.display = 'none'; }
+            if (endEl) { endEl.classList.add('hidden'); endEl.style.display = 'none'; }
+            if (startEl) { startEl.classList.remove('hidden'); startEl.style.display = 'flex'; }
         }
 
-        function bindAllUIControls() {
-            // Dil değiştirme butonları
-            bindTap(document.getElementById('langBtnTr'), () => setLanguage('tr'));
-            bindTap(document.getElementById('langBtnEn'), () => setLanguage('en'));
-            bindTap(document.getElementById('hudLangToggleBtn'), () => {
-                setLanguage(currentLang === 'tr' ? 'en' : 'tr');
-            });
+        function triggerGameOver(reasonCode) {
+            if (gameState.status !== 'PLAYING') return;
+            gameState.status = reasonCode === 'WIN' ? 'VICTORY' : 'GAMEOVER';
 
-            // Sınav şıkları (A, B, C, D)
-            document.querySelectorAll('#abcdGrid .abcd-btn').forEach(btn => {
-                bindTap(btn, () => {
-                    const opt = btn.getAttribute('data-opt');
-                    handlePlayerAnswerChoice(opt);
-                });
-            });
+            const t = I18N[currentLang];
+            const badge = document.getElementById('endBadge');
+            const title = document.getElementById('endTitle');
+            const reason = document.getElementById('endReason');
+            const phoneOverlay = document.getElementById('teacherPhoneOverlay');
+            const underDeskOverlay = document.getElementById('underDeskOverlay');
+            if (phoneOverlay) phoneOverlay.classList.add('hidden');
+            if (underDeskOverlay) underDeskOverlay.classList.add('hidden');
 
-            bindTap(document.getElementById('btnGoToPhone'), startWalkToTeacherPhone);
-            bindTap(document.getElementById('btnReturnToSeat'), startWalkBackToSeat);
-            bindTap(document.getElementById('btnUnderDesk'), openUnderDeskPeek);
-            bindTap(document.getElementById('btnCloseUnderDesk'), closeUnderDeskPeek);
-            bindTap(document.getElementById('btnWhisperSus'), () => {
-                if (gameState.status === 'PLAYING' && gameState.currentView === 'BACK' && gameState.snitch.active) {
-                    audioEngine.triggerWhisperCommand();
-                    silenceBackSnitch();
+            if (reasonCode === 'WIN') {
+                audioEngine.playVictory();
+                const diffName = t.diffNames[gameState.baseDifficulty];
+                badge.textContent = t.endStates.WIN.badge;
+                badge.style.color = '#34d399';
+                badge.style.borderColor = 'rgba(52, 211, 153, 0.5)';
+                title.textContent = t.endStates.WIN.title;
+                reason.textContent = t.endStates.WIN.reason(diffName, gameState.totalQuestions);
+            } else {
+                const isSniperShot = reasonCode.startsWith('SNIPER');
+                const isTimeUp = reasonCode === 'TIME_UP';
+                if (isTimeUp) {
+                    audioEngine.playSchoolBell();
+                } else {
+                    audioEngine.playGunshot(isSniperShot);
                 }
-            });
 
-            bindTap(document.getElementById('btnApplyPhoneAnswer'), () => {
-                const qIdx = gameState.currentQuestionIndex;
-                const currentQ = gameState.questions[qIdx];
-                if (currentQ) {
-                    handlePlayerAnswerChoice(currentQ.answer);
+                const dmg = document.getElementById('damageOverlay');
+                const svg = document.getElementById('crackedGlassSvg');
+                if (dmg) dmg.style.opacity = isTimeUp ? '0.45' : '0.88';
+                if (!isTimeUp && svg) {
+                    svg.style.display = 'block';
+                    svg.style.opacity = '0.9';
                 }
-            });
 
-            [1, 2, 3, 4, 5].forEach(lvl => {
-                bindTap(document.getElementById(`diffBtn-${lvl}`), () => selectDifficulty(lvl));
-            });
+                document.body.classList.remove('shake-active');
+                void document.body.offsetWidth;
+                document.body.classList.add('shake-active');
 
-            const startSlider = document.getElementById('startMicSlider');
-            const hudSlider = document.getElementById('hudMicSlider');
-            if (startSlider && !startSlider.dataset.bound) {
-                startSlider.dataset.bound = '1';
-                startSlider.addEventListener('input', (e) => syncThreshold(e.target.value));
+                badge.textContent = t.endStates[reasonCode].badge;
+                badge.style.color = '#f87171';
+                badge.style.borderColor = 'rgba(248, 113, 113, 0.5)';
+                title.textContent = t.endStates[reasonCode].title;
+                reason.textContent = t.endStates[reasonCode].reason;
             }
-            if (hudSlider && !hudSlider.dataset.bound) {
-                hudSlider.dataset.bound = '1';
-                hudSlider.addEventListener('input', (e) => syncThreshold(e.target.value));
-            }
 
-            bindTap(document.getElementById('enableMicBtn'), async () => {
-                const t = I18N[currentLang];
-                const statusEl = document.getElementById('startMicStatus');
-                if (statusEl) statusEl.textContent = t.micOpening;
-                const ok = await audioEngine.enableMicrophone();
-                if (statusEl) {
-                    if (ok) {
-                        statusEl.textContent = t.micReady;
-                        statusEl.style.color = '#34d399';
-                    } else {
-                        statusEl.textContent = t.micDenied;
-                        statusEl.style.color = '#fbbf24';
-                    }
-                }
-            });
+            document.getElementById('finalProgress').textContent = `${gameState.currentQuestionIndex} / ${gameState.totalQuestions}`;
+            document.getElementById('finalSnipers').textContent = gameState.snipersScared;
 
-            bindTap(document.getElementById('testSpatialBtn'), runSpatialSoundTest);
-            bindTap(document.getElementById('tabSetupBtn'), () => switchStartMenuTab('SETUP'));
-            bindTap(document.getElementById('tabGuideBtn'), () => switchStartMenuTab('GUIDE'));
-            bindTap(document.getElementById('startWithMicBtn'), () => startGame(true));
-            bindTap(document.getElementById('startNoMicBtn'), () => startGame(false));
-            bindTap(document.getElementById('restartBtn'), () => startGame(gameState.useMic));
-
-            bindTap(document.getElementById('backToMenuBtn'), returnToMainMenu);
-            bindTap(document.getElementById('hudBackToMenuBtn'), returnToMainMenu);
-
-            bindTap(document.getElementById('btnViewLeft'), () => setCameraView('LEFT'));
-            bindTap(document.getElementById('btnViewFront'), () => setCameraView('FRONT'));
-            bindTap(document.getElementById('btnViewRight'), () => setCameraView('RIGHT'));
-            bindTap(document.getElementById('btnViewBack'), () => setCameraView('BACK'));
-            bindTap(document.getElementById('btnSimulateNoise'), () => audioEngine.triggerLoudNoiseTest());
-
-            bindTap(document.getElementById('btnWhisperVer'), () => {
-                if (gameState.status === 'PLAYING') {
-                    setCameraView('RIGHT');
-                    audioEngine.triggerWhisperCommand();
-                    grantClassmatePaper();
-                }
-            });
+            setTimeout(() => {
+                const hudTopEl = document.getElementById('hudTop');
+                const hudBotEl = document.getElementById('hudBottom');
+                const endEl = document.getElementById('endScreen');
+                if (hudTopEl) { hudTopEl.classList.add('hidden'); hudTopEl.style.display = 'none'; }
+                if (hudBotEl) { hudBotEl.classList.add('hidden'); hudBotEl.style.display = 'none'; }
+                if (endEl) { endEl.classList.remove('hidden'); endEl.style.display = 'flex'; }
+            }, reasonCode === 'WIN' ? 280 : 920);
         }
 
-        // Dokunmatik Kaydırma (iPad / Mobil Swipe)
-        let touchStartX = 0;
-        let touchStartY = 0;
+        // =========================================================================
+        // 6. OLAY DİNLEYİCİLERİ
+        // =========================================================================
+        document.getElementById('langBtnTr').addEventListener('click', () => setLanguage('tr'));
+        document.getElementById('langBtnEn').addEventListener('click', () => setLanguage('en'));
+        document.getElementById('hudLangToggleBtn').addEventListener('click', () => {
+            setLanguage(currentLang === 'tr' ? 'en' : 'tr');
+        });
 
+        document.getElementById('tabSetupBtn').addEventListener('click', () => {
+            document.getElementById('tabSetupBtn').classList.add('active');
+            document.getElementById('tabGuideBtn').classList.remove('active');
+            document.getElementById('menuSetupView').classList.remove('hidden');
+            document.getElementById('menuGuideView').classList.add('hidden');
+        });
+
+        document.getElementById('tabGuideBtn').addEventListener('click', () => {
+            document.getElementById('tabGuideBtn').classList.add('active');
+            document.getElementById('tabSetupBtn').classList.remove('active');
+            document.getElementById('menuGuideView').classList.remove('hidden');
+            document.getElementById('menuSetupView').classList.add('hidden');
+        });
+
+        [1, 2, 3, 4, 5].forEach(lvl => {
+            const btn = document.getElementById(`diffBtn-${lvl}`);
+            if (btn) btn.addEventListener('click', () => selectDifficulty(lvl));
+        });
+
+        document.getElementById('enableMicBtn').addEventListener('click', async () => {
+            const statusEl = document.getElementById('startMicStatus');
+            const t = I18N[currentLang];
+            statusEl.textContent = t.micOpening;
+            const ok = await audioEngine.enableMicrophone();
+            if (ok) {
+                statusEl.textContent = t.micReady;
+                statusEl.style.color = '#34d399';
+            } else {
+                statusEl.textContent = t.micDenied;
+                statusEl.style.color = '#fbbf24';
+            }
+        });
+
+        function syncThreshold(val) {
+            const num = parseInt(val, 10);
+            audioEngine.threshold = num;
+            document.getElementById('startMicSlider').value = num;
+            document.getElementById('hudMicSlider').value = num;
+            document.getElementById('startMicMarker').style.left = num + '%';
+            document.getElementById('hudMicMarker').style.left = num + '%';
+        }
+
+        document.getElementById('startMicSlider').addEventListener('input', (e) => syncThreshold(e.target.value));
+        document.getElementById('hudMicSlider').addEventListener('input', (e) => syncThreshold(e.target.value));
+
+        document.getElementById('startWithMicBtn').addEventListener('click', async () => {
+            if (!audioEngine.micActive) {
+                await audioEngine.enableMicrophone();
+            }
+            startGame(true);
+        });
+
+        document.getElementById('startNoMicBtn').addEventListener('click', () => {
+            startGame(false);
+        });
+
+        let testToggle = false;
+        document.getElementById('testSpatialBtn').addEventListener('click', () => {
+            testToggle = !testToggle;
+            const loc = testToggle ? 'LEFT' : 'BACK';
+            audioEngine.playSpatialSniperCock(loc, 0);
+            const fb = document.getElementById('startFeedback');
+            const t = I18N[currentLang];
+            fb.textContent = loc === 'LEFT' ? t.testLeftMsg : t.testBackMsg;
+        });
+
+        document.getElementById('btnViewLeft').addEventListener('click', () => setView('LEFT'));
+        document.getElementById('btnViewFront').addEventListener('click', () => setView('FRONT'));
+        document.getElementById('btnViewRight').addEventListener('click', () => setView('RIGHT'));
+        document.getElementById('btnViewBack').addEventListener('click', () => setView('BACK'));
+        document.getElementById('btnUnderDesk').addEventListener('click', openUnderDeskPeek);
+        document.getElementById('btnCloseUnderDesk').addEventListener('click', closeUnderDeskPeek);
+        document.getElementById('btnGoToPhone').addEventListener('click', startWalkToTeacherPhone);
+        document.getElementById('btnReturnToSeat').addEventListener('click', startWalkBackToSeat);
+        document.getElementById('btnApplyPhoneAnswer').addEventListener('click', () => {
+            const qObj = gameState.questions[gameState.currentQuestionIndex];
+            if (qObj) {
+                handleOptionSelect(qObj.answer, null);
+            }
+        });
+
+        document.getElementById('btnWhisperVer').addEventListener('click', requestPaperFromClassmate);
+        document.getElementById('btnWhisperSus').addEventListener('click', silenceBackSnitch);
+
+        document.getElementById('btnSimulateNoise').addEventListener('click', () => {
+            audioEngine.triggerLoudNoiseTest();
+        });
+
+        document.getElementById('restartBtn').addEventListener('click', () => {
+            startGame(gameState.useMic);
+        });
+
+        document.getElementById('backToMenuBtn').addEventListener('click', returnToMainMenu);
+        document.getElementById('hudBackToMenuBtn').addEventListener('click', returnToMainMenu);
+
+        document.getElementById('abcdGrid').querySelectorAll('.abcd-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const opt = btn.getAttribute('data-opt');
+                handleOptionSelect(opt, btn);
+            });
+        });
+
+        audioEngine.onKeywordSpoken = () => {
+            if (gameState.status === 'PLAYING' && gameState.phone.mode === 'AT_SEAT' && gameState.currentView === 'RIGHT') {
+                requestPaperFromClassmate();
+            }
+        };
+
+        audioEngine.onSniperShoutSpoken = () => {
+            if (gameState.status === 'PLAYING' && gameState.phone.mode === 'AT_SEAT' && gameState.currentView === 'RIGHT') {
+                triggerSecretSniperPanic();
+            }
+        };
+
+        audioEngine.onSusSpoken = () => {
+            if (gameState.status === 'PLAYING' && gameState.snitch.active) {
+                silenceBackSnitch();
+            }
+        };
+
+        let touchStartX = null;
         canvas.addEventListener('touchstart', (e) => {
-            if (e.touches.length > 0) {
-                touchStartX = e.touches[0].clientX;
-                touchStartY = e.touches[0].clientY;
-            }
+            if (e.touches.length > 0) touchStartX = e.touches[0].clientX;
         }, { passive: true });
 
         canvas.addEventListener('touchend', (e) => {
-            if (gameState.status !== 'PLAYING' || e.changedTouches.length === 0) return;
+            if (touchStartX === null || e.changedTouches.length === 0) return;
             const dx = e.changedTouches[0].clientX - touchStartX;
-            const dy = e.changedTouches[0].clientY - touchStartY;
-            if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {
-                rotateCameraStep(dx < 0 ? 1 : -1);
-            } else if (dy > 55 && Math.abs(dy) > Math.abs(dx)) {
-                setCameraView('BACK');
-            } else if (dy < -55 && Math.abs(dy) > Math.abs(dx)) {
-                setCameraView('FRONT');
+            touchStartX = null;
+            if (Math.abs(dx) > 42 && gameState.status === 'PLAYING' && gameState.phone.mode === 'AT_SEAT') {
+                stepCameraView(dx < 0 ? 1 : -1);
             }
         }, { passive: true });
 
-        // Klavye Kontrolleri
         window.addEventListener('keydown', (e) => {
             if (gameState.status === 'START') {
-                if (e.code === 'Digit1' || e.code === 'Numpad1') selectDifficulty(1);
-                if (e.code === 'Digit2' || e.code === 'Numpad2') selectDifficulty(2);
-                if (e.code === 'Digit3' || e.code === 'Numpad3') selectDifficulty(3);
-                if (e.code === 'Digit4' || e.code === 'Numpad4') selectDifficulty(4);
-                if (e.code === 'Digit5' || e.code === 'Numpad5') selectDifficulty(5);
-                if (e.code === 'KeyT') runSpatialSoundTest();
-                if (e.code === 'KeyL') setLanguage(currentLang === 'tr' ? 'en' : 'tr');
-                if (e.code === 'Enter' || e.code === 'Space') startGame(false);
+                if (['1', '2', '3', '4', '5'].includes(e.key)) {
+                    selectDifficulty(parseInt(e.key, 10));
+                }
                 return;
             }
+            if (gameState.status !== 'PLAYING') return;
 
-            if (gameState.status === 'PLAYING') {
-                if (e.code === 'ArrowLeft' || e.code === 'KeyQ') rotateCameraStep(-1);
-                if (e.code === 'ArrowRight' || e.code === 'KeyE') rotateCameraStep(1);
-                if (e.code === 'ArrowUp' || e.code === 'KeyW') setCameraView('FRONT');
-                if (e.code === 'ArrowDown') setCameraView('BACK');
+            if (e.key === 't' || e.key === 'T') {
+                startWalkToTeacherPhone();
+                return;
+            }
+            if (e.key === 's' || e.key === 'S') {
+                openUnderDeskPeek();
+                return;
+            }
+            if (e.key === 'Escape' || e.code === 'Space') {
+                if (gameState.underDesk.active) {
+                    closeUnderDeskPeek();
+                    return;
+                }
+                if (gameState.phone.mode === 'AT_PHONE' || gameState.phone.mode === 'WALKING_TO_PHONE') {
+                    startWalkBackToSeat();
+                    return;
+                }
+            }
 
-                if (e.code === 'KeyS') {
-                    openUnderDeskPeek();
-                }
-                if (e.code === 'KeyT') {
-                    startWalkToTeacherPhone();
-                }
-                if (e.code === 'Space') {
-                    if (gameState.underDesk.active) {
-                        closeUnderDeskPeek();
-                    } else if (gameState.phone.mode === 'AT_PHONE' || gameState.phone.mode === 'WALKING_TO_PHONE') {
-                        startWalkBackToSeat();
-                    }
-                }
-                if (e.code === 'Escape') {
-                    if (gameState.underDesk.active) {
-                        closeUnderDeskPeek();
-                    } else if (gameState.phone.mode === 'AT_PHONE' || gameState.phone.mode === 'WALKING_TO_PHONE') {
-                        startWalkBackToSeat();
-                    } else {
-                        returnToMainMenu();
-                    }
-                }
+            if (e.key === 'ArrowLeft' || e.key === 'q' || e.key === 'Q') stepCameraView(-1);
+            if (e.key === 'ArrowRight' || e.key === 'e' || e.key === 'E') stepCameraView(1);
+            if (e.key === 'ArrowUp' || e.key === 'w' || e.key === 'W') setView('FRONT');
+            if (e.key === 'ArrowDown') setView('BACK');
+            if (e.key === 'v' || e.key === 'V') requestPaperFromClassmate();
+            if (e.key === 'k' || e.key === 'K') triggerSecretSniperPanic();
 
-                if (e.code === 'KeyV' || e.code === 'KeyG') {
-                    setCameraView('RIGHT');
-                    audioEngine.triggerWhisperCommand();
-                    grantClassmatePaper();
-                }
-
-                if (e.code === 'KeyK' && gameState.currentView === 'RIGHT' && gameState.phone.mode === 'AT_SEAT') {
-                    triggerSecretSniperPanic();
-                }
-
-                // A / B / C / D Şık Seçimi (1-4 ve A-D)
-                if (e.code === 'Digit1' || e.code === 'Numpad1' || e.code === 'KeyA') handlePlayerAnswerChoice('A');
-                if (e.code === 'Digit2' || e.code === 'Numpad2' || e.code === 'KeyB') handlePlayerAnswerChoice('B');
-                if (e.code === 'Digit3' || e.code === 'Numpad3' || e.code === 'KeyC') handlePlayerAnswerChoice('C');
-                if (e.code === 'Digit4' || e.code === 'Numpad4' || e.code === 'KeyD') handlePlayerAnswerChoice('D');
+            const upper = e.key.toUpperCase();
+            const keyMap = { '1': 'A', '2': 'B', '3': 'C', '4': 'D', 'A': 'A', 'B': 'B', 'C': 'C', 'D': 'D' };
+            if (keyMap[upper]) {
+                const targetOpt = keyMap[upper];
+                const btnEl = document.querySelector(`.abcd-btn[data-opt="${targetOpt}"]`);
+                handleOptionSelect(targetOpt, btnEl);
             }
         });
 
@@ -6058,19 +5568,379 @@
             renderer.setSize(window.innerWidth, window.innerHeight);
         });
 
-        document.addEventListener('DOMContentLoaded', () => {
-            bindAllUIControls();
-            setLanguage('tr');
-        });
+        // =========================================================================
+        // 7. ANA ANİMASYON VE FİZİK DÖNGÜSÜ
+        // =========================================================================
+        let lastTime = performance.now();
 
-        bindAllUIControls();
-        setLanguage('tr');
+        function updateMicMeters() {
+            const level = audioEngine.updateMicLevel();
+            const barId = gameState.status === 'PLAYING' ? 'hudMicBar' : 'startMicBar';
+            const bar = document.getElementById(barId);
+            if (bar) {
+                bar.style.width = level + '%';
+                if (level > audioEngine.threshold) {
+                    bar.style.background = 'linear-gradient(90deg, #f59e0b, #ef4444)';
+                } else {
+                    bar.style.background = 'linear-gradient(90deg, #38bdf8, #34d399)';
+                }
+            }
+            return level;
+        }
 
-        window.onload = function () {
-            bindAllUIControls();
-            window.focus();
+        function animate(now) {
             requestAnimationFrame(animate);
-        };
+            const dt = Math.min(0.05, (now - lastTime) / 1000);
+            lastTime = now;
+
+            const micLevel = updateMicMeters();
+
+            // Duvar saati yelkovan dönüşü
+            minuteHand.rotation.z -= dt * 0.14;
+            hourHand.rotation.z -= dt * 0.012;
+
+            // Telefon ekranının nefes alan hafif parıltısı
+            phoneGlow.intensity = 0.28 + Math.sin(now * 0.005) * 0.08;
+
+            // Kamera açı ve konum interpolasyonu
+            const lerpFactor = Math.min(1, dt * 11);
+            gameState.currentYaw += (gameState.targetYaw - gameState.currentYaw) * lerpFactor;
+            gameState.currentPitch += (gameState.targetPitch - gameState.currentPitch) * lerpFactor;
+
+            if (Math.abs(camera.fov - gameState.targetFov) > 0.05) {
+                camera.fov += (gameState.targetFov - camera.fov) * lerpFactor;
+                camera.updateProjectionMatrix();
+            }
+
+            if (gameState.status === 'PLAYING') {
+                // 0. Sınav Geri Sayım Saati & Kalp Atışı
+                gameState.examTimeRemaining -= dt;
+                const clockEl = document.getElementById('examClockText');
+                const timerCard = document.getElementById('hudTimerCard');
+                if (clockEl) clockEl.textContent = formatClock(gameState.examTimeRemaining);
+
+                if (gameState.examTimeRemaining <= 15.0) {
+                    if (timerCard) timerCard.classList.add('urgent');
+                    gameState.heartbeatAccum += dt;
+                    if (gameState.heartbeatAccum >= 0.85) {
+                        gameState.heartbeatAccum = 0;
+                        audioEngine.playHeartbeatTick();
+                    }
+                }
+
+                if (gameState.examTimeRemaining <= 0) {
+                    triggerGameOver('TIME_UP');
+                    return;
+                }
+
+                // 0.25 Sol / Arka Cam 5 Saniyelik Bakış Sayacı (5 sn dolunca otomatik Tahtaya döner)
+                if (gameState.phone.mode === 'AT_SEAT' && !gameState.underDesk.active &&
+                    (gameState.currentView === 'LEFT' || gameState.currentView === 'BACK')) {
+                    const prevSec = Math.ceil(gameState.windowLookTimer);
+                    gameState.windowLookTimer -= dt;
+                    if (gameState.windowLookTimer <= 0) {
+                        setView('FRONT');
+                    } else {
+                        const curSec = Math.ceil(gameState.windowLookTimer);
+                        if (curSec !== prevSec) {
+                            updateViewButtons();
+                        }
+                        updateContextPanelUI();
+                    }
+                }
+
+                // 0.5. Öğretmenin Telefonuna Süzülme / Sıraya Dönüş Hareketi
+                const pMode = gameState.phone.mode;
+                if (pMode === 'WALKING_TO_PHONE') {
+                    gameState.phone.walkProgress = Math.min(1, gameState.phone.walkProgress + dt * 2.1);
+                    audioEngine.playSneakFootstep();
+                    if (gameState.phone.walkProgress >= 1) {
+                        gameState.phone.mode = 'AT_PHONE';
+                        audioEngine.playPhoneUnlockChime();
+                        renderTeacherPhoneContent();
+                        const phoneOverlay = document.getElementById('teacherPhoneOverlay');
+                        if (phoneOverlay) phoneOverlay.classList.remove('hidden');
+                        updatePhoneButtonUI();
+                    }
+                } else if (pMode === 'WALKING_BACK') {
+                    gameState.phone.walkProgress = Math.max(0, gameState.phone.walkProgress - dt * 2.4);
+                    audioEngine.playSneakFootstep();
+                    if (gameState.phone.walkProgress <= 0) {
+                        gameState.phone.mode = 'AT_SEAT';
+                        updatePhoneButtonUI();
+                        updateViewButtons();
+                        updateContextPanelUI();
+                    }
+                }
+
+                const tWalk = gameState.phone.walkProgress;
+                const smoothT = tWalk * tWalk * (3 - 2 * tWalk);
+                gameState.cameraPos.lerpVectors(SEAT_CAMERA_POS, PHONE_CAMERA_POS, smoothT);
+                if (gameState.underDesk.active && smoothT < 0.05) {
+                    gameState.cameraPos.lerp(UNDER_DESK_CAMERA_POS, lerpFactor);
+                }
+
+                const walkBob = (pMode === 'WALKING_TO_PHONE' || pMode === 'WALKING_BACK')
+                    ? Math.sin(smoothT * Math.PI * 6) * 0.035
+                    : 0;
+                camera.position.set(gameState.cameraPos.x, gameState.cameraPos.y + walkBob, gameState.cameraPos.z);
+
+                if (gameState.noiseGraceTimer > 0) {
+                    gameState.noiseGraceTimer -= dt;
+                }
+
+                // 1. Toast Zamanlayıcıları
+                if (gameState.glintToastTimer > 0) {
+                    gameState.glintToastTimer -= dt;
+                    if (gameState.glintToastTimer <= 0) {
+                        document.getElementById('glintToast').classList.add('hidden');
+                    }
+                }
+
+                if (gameState.secretPanicToastTimer > 0) {
+                    gameState.secretPanicToastTimer -= dt;
+                    if (gameState.secretPanicToastTimer <= 0) {
+                        document.getElementById('secretPanicToast').classList.add('hidden');
+                    }
+                }
+
+                // 2. Arka Sıradaki İspiyoncu Öğrenci Mekaniği
+                if (gameState.snitch.active) {
+                    gameState.snitch.timer -= dt;
+                    snitchGroup.position.y = Math.abs(Math.sin(now * 0.015)) * 0.08;
+                    snRaiseArm.position.y = 1.48 + Math.sin(now * 0.02) * 0.05;
+                    updateContextPanelUI();
+
+                    if (gameState.snitch.timer <= 0) {
+                        triggerGameOver('SNITCH');
+                        return;
+                    }
+                } else {
+                    snitchGroup.position.y = 0;
+                    snRaiseArm.position.y = 1.25;
+                    gameState.snitch.cooldown -= dt;
+                    if (
+                        gameState.snitch.cooldown <= 0 &&
+                        gameState.phone.mode === 'AT_SEAT' &&
+                        gameState.currentView === 'RIGHT' &&
+                        gameState.classmate.paperSharedTimer > 0 &&
+                        gameState.teacher.state === 'WRITING'
+                    ) {
+                        gameState.snitch.active = true;
+                        gameState.snitch.timer = 5.5;
+                        gameState.snitch.maxTime = 5.5;
+                        audioEngine.playSnitchAlert();
+                        const sToast = document.getElementById('snitchToast');
+                        if (sToast) sToast.classList.remove('hidden');
+                        updateContextPanelUI();
+                    }
+                }
+
+                // 3. Sıra Arkadaşının Kağıdı Açma Süresi ve 3D Animasyonu
+                if (gameState.classmate.whisperCooldown > 0) {
+                    gameState.classmate.whisperCooldown -= dt;
+                }
+                if (gameState.classmate.panicCooldown > 0) {
+                    gameState.classmate.panicCooldown -= dt;
+                }
+
+                if (gameState.classmate.panicTimer > 0) {
+                    gameState.classmate.panicTimer -= dt;
+                    classmateGroup.position.y = Math.abs(Math.sin(now * 0.018)) * 0.09;
+                    cmLeftArm.rotation.x = -Math.PI * 0.35;
+                    cmRightArm.rotation.x = -Math.PI * 0.35;
+                } else {
+                    classmateGroup.position.y = 0;
+                    cmLeftArm.rotation.x = Math.PI / 3;
+                    cmRightArm.rotation.x = Math.PI / 3;
+                }
+
+                if (gameState.classmate.paperSharedTimer > 0) {
+                    gameState.classmate.paperSharedTimer -= dt;
+
+                    classmateDeskObj.coverBook.position.x += (0.48 - classmateDeskObj.coverBook.position.x) * 0.18;
+                    classmateDeskObj.coverBook.rotation.y += (-0.42 - classmateDeskObj.coverBook.rotation.y) * 0.18;
+                    classmateDeskObj.paper.position.x += (-0.10 - classmateDeskObj.paper.position.x) * 0.18;
+                    classmateDeskObj.paper.rotation.z += (0.04 - classmateDeskObj.paper.rotation.z) * 0.18;
+
+                    if (gameState.classmate.nodTimer > 0) {
+                        gameState.classmate.nodTimer -= dt;
+                        cmHead.rotation.x = Math.sin(now * 0.025) * 0.25;
+                    } else {
+                        cmHead.rotation.x = 0;
+                    }
+
+                    if (gameState.phone.mode === 'AT_SEAT' && gameState.currentView === 'RIGHT') {
+                        updateContextPanelUI();
+                    }
+
+                    if (gameState.classmate.paperSharedTimer <= 0) {
+                        gameState.classmate.paperSharedTimer = 0;
+                        updateContextPanelUI();
+                    }
+                } else {
+                    classmateDeskObj.coverBook.position.x += (0.16 - classmateDeskObj.coverBook.position.x) * 0.16;
+                    classmateDeskObj.coverBook.rotation.y += (-0.08 - classmateDeskObj.coverBook.rotation.y) * 0.16;
+                    classmateDeskObj.paper.position.x += (0.18 - classmateDeskObj.paper.position.x) * 0.16;
+                    classmateDeskObj.paper.rotation.z += (-0.15 - classmateDeskObj.paper.rotation.z) * 0.16;
+                    cmHead.rotation.x = 0;
+                }
+
+                // 4. Ses Bariyeri Kontrolü (Hoca & Telefonda Yakalanma)
+                const isNoiseTooLoud = (gameState.noiseGraceTimer <= 0) && (micLevel > audioEngine.threshold);
+
+                if (gameState.phone.mode !== 'AT_SEAT' && isNoiseTooLoud) {
+                    teacherGroup.rotation.y = 0;
+                    teacherGun.visible = true;
+                    teacherMuzzleLight.intensity = 6;
+                    triggerGameOver('TEACHER_PHONE');
+                    return;
+                }
+
+                if (gameState.teacher.state === 'DISTRACTED') {
+                    gameState.teacher.timer -= dt;
+                    teacherGroup.position.x += (-3.45 - teacherGroup.position.x) * 0.12;
+                    teacherGroup.position.z += (-1.20 - teacherGroup.position.z) * 0.12;
+                    teacherGroup.rotation.y += (-Math.PI / 2 - teacherGroup.rotation.y) * 0.16;
+                    teacherRightArm.rotation.x = -0.35 + Math.sin(now * 0.02) * 0.12;
+                    teacherRightArm.rotation.z = 0;
+                    alertExclamation.visible = true;
+
+                    if (gameState.teacher.timer <= 0) {
+                        gameState.teacher.state = 'WRITING';
+                        alertExclamation.visible = false;
+                        updateTeacherStatusHUD();
+                    }
+                } else if (gameState.teacher.state === 'WRITING') {
+                    teacherGroup.position.x += (0.15 - teacherGroup.position.x) * 0.12;
+                    teacherGroup.position.z += (-3.55 - teacherGroup.position.z) * 0.12;
+
+                    gameState.teacher.chalkPhase += dt * 10;
+                    teacherGroup.rotation.y = Math.PI;
+                    teacherRightArm.rotation.x = -0.75 + Math.sin(gameState.teacher.chalkPhase) * 0.25;
+                    teacherRightArm.rotation.z = Math.cos(gameState.teacher.chalkPhase * 0.7) * 0.2;
+
+                    updateChalkboardStrokes(dt);
+                    audioEngine.playChalkStroke();
+
+                    if (isNoiseTooLoud) {
+                        gameState.teacher.state = 'ALERTED';
+                        gameState.teacher.timer = 0.28;
+                        alertExclamation.visible = true;
+                        audioEngine.playTeacherAlert();
+                        updateTeacherStatusHUD();
+                    }
+                } else if (gameState.teacher.state === 'ALERTED') {
+                    gameState.teacher.timer -= dt;
+                    teacherGroup.rotation.y = Math.PI * (gameState.teacher.timer / 0.28);
+
+                    if (gameState.teacher.timer <= 0) {
+                        const cfg = DIFFICULTY_CONFIGS[gameState.baseDifficulty];
+                        gameState.teacher.state = 'LOOKING';
+                        gameState.teacher.timer = cfg.teacherLookTime;
+                        teacherGroup.rotation.y = 0;
+                        teacherRightArm.rotation.x = 0;
+                        teacherRightArm.rotation.z = 0;
+                        updateTeacherStatusHUD();
+                    }
+                } else if (gameState.teacher.state === 'LOOKING') {
+                    gameState.teacher.timer -= dt;
+                    teacherGroup.rotation.y = 0;
+
+                    const isCaughtCheating =
+                        (gameState.phone.mode !== 'AT_SEAT') ||
+                        gameState.underDesk.active ||
+                        (gameState.currentView === 'RIGHT' && gameState.classmate.paperSharedTimer > 0) ||
+                        (micLevel > audioEngine.threshold);
+
+                    if (isCaughtCheating) {
+                        teacherGun.visible = true;
+                        teacherRightArm.rotation.x = -Math.PI / 2.1;
+                        teacherMuzzleLight.intensity = 6;
+                        triggerGameOver('TEACHER');
+                        return;
+                    }
+
+                    if (gameState.teacher.timer <= 0) {
+                        gameState.teacher.state = 'WRITING';
+                        alertExclamation.visible = false;
+                        updateTeacherStatusHUD();
+                    }
+                }
+
+                // 5. Çatıdaki Keskin Nişancı & Kırmızı Lazer Uyarısı
+                if (!gameState.sniper.active) {
+                    gameState.sniper.cooldown -= dt;
+                    if (gameState.sniper.cooldown <= 0) {
+                        spawnSniper();
+                    }
+                } else if (gameState.sniper.retreating) {
+                    gameState.sniper.retreatTimer -= dt;
+                    sniperGroup.position.y -= dt * 2.2;
+                    sniperGroup.rotation.x += dt * 1.4;
+
+                    if (gameState.sniper.retreatTimer <= 0) {
+                        gameState.sniper.active = false;
+                        gameState.sniper.retreating = false;
+                        sniperGroup.visible = false;
+                        sniperGroup.rotation.x = 0;
+                        const cfg = DIFFICULTY_CONFIGS[gameState.baseDifficulty];
+                        gameState.sniper.cooldown = cfg.sniperCooldownMin + Math.random() * (cfg.sniperCooldownMax - cfg.sniperCooldownMin);
+                    }
+                } else {
+                    gameState.sniper.timer -= dt;
+
+                    const pulse = 1 + Math.sin(now * 0.018) * 0.25;
+                    scopeGlint.scale.set(pulse, pulse, pulse);
+                    scopeHalo.scale.set(pulse * 1.35, pulse * 1.35, pulse * 1.35);
+                    glintPointLight.intensity = 1.4 + Math.sin(now * 0.025) * 0.8;
+
+                    if (gameState.sniper.timer <= 1.2) {
+                        deskLaserDot.visible = true;
+                        sniperLaserLine.visible = true;
+
+                        const jitterX = Math.sin(now * 0.045) * 0.03;
+                        const jitterZ = Math.cos(now * 0.052) * 0.03;
+                        deskLaserDot.position.set(-1.35 + jitterX, 0.815, 0.85 + jitterZ);
+                        deskLaserGlow.intensity = 1.2 + Math.sin(now * 0.06) * 0.7;
+
+                        const startPos = sniperGroup.position.clone().add(new THREE.Vector3(0, 0.28, 0));
+                        const endPos = deskLaserDot.position.clone();
+                        sniperLaserLine.geometry.setFromPoints([startPos, endPos]);
+                        sniperLaserLine.material.opacity = 0.35 + Math.sin(now * 0.05) * 0.2;
+                    } else {
+                        deskLaserDot.visible = false;
+                        sniperLaserLine.visible = false;
+                    }
+
+                    if (gameState.phone.mode === 'AT_SEAT' && gameState.currentView === gameState.sniper.location) {
+                        scareSniperAway();
+                    } else if (gameState.sniper.timer <= 0) {
+                        deskLaserDot.visible = false;
+                        sniperLaserLine.visible = false;
+                        triggerGameOver(gameState.sniper.location === 'LEFT' ? 'SNIPER_LEFT' : 'SNIPER_BACK');
+                        return;
+                    }
+                }
+            } else {
+                camera.position.copy(SEAT_CAMERA_POS);
+                gameState.currentYaw = Math.sin(now * 0.00035) * 0.14;
+                gameState.currentPitch = -0.05;
+                gameState.teacher.chalkPhase += dt * 8;
+                teacherGroup.rotation.y = Math.PI;
+                teacherRightArm.rotation.x = -0.75 + Math.sin(gameState.teacher.chalkPhase) * 0.22;
+            }
+
+            camera.rotation.order = 'YXZ';
+            camera.rotation.y = gameState.currentYaw;
+            camera.rotation.x = gameState.currentPitch;
+
+            renderer.render(scene, camera);
+        }
+
+        // İlk açılışta Türkçe çevirileri, kılavuzu ve zorluğu yükle
+        setLanguage('tr');
+        requestAnimationFrame(animate);
     </script>
 </body>
 </html>
